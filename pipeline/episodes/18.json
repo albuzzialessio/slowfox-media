@@ -1,0 +1,27 @@
+{
+ "id": 18,
+ "tag": "SFIDA 30 GIORNI",
+ "theme": "purple",
+ "sentences": [
+  ["Sfida: 30 giorni per sistemare i tuoi soldi.", "Sfida: trenta giorni per sistemare i tuoi soldi."],
+  "Settimana uno: segna ogni spesa, anche il caffè.",
+  "Settimana due: disdici un abbonamento che non usi.",
+  ["Settimana 3: metti da parte il 10% appena entra lo stipendio.", "Settimana tre: metti da parte il dieci per cento appena entra lo stipendio."],
+  "Settimana quattro: guarda quanto sei riuscito a mettere da parte.",
+  ["Esempio: con 1.500 € al mese, il 10% sono 150 €.", "Esempio: con millecinquecento euro al mese, il dieci per cento sono centocinquanta euro."],
+  "Non serve cambiare vita, serve iniziare.",
+  "Ci stai? Scrivi ci sto nei commenti e salva il video."
+ ],
+ "caption": "Sfida di 30 giorni per sistemare i tuoi soldi: 4 settimane, 4 passi semplici.",
+ "post": "Sfida di 30 giorni per sistemare i tuoi soldi: 4 settimane, 4 passi semplici (esempio: 10% di 1.500 € = 150 €). Ci stai? Scrivi \"ci sto\" 👇 #soldi #educazionefinanziaria #risparmiare #sfida30giorni #mentalità #imparacontiktok",
+ "scenes": [
+  ["question", {"lines": ["SFIDA 30 GIORNI", "SEI PRONTO?"]}],
+  ["hero", {"icon": "wallet", "lines": ["SETTIMANA 1", "SEGNA OGNI SPESA"]}],
+  ["list", {"items": [["cross", "Abbonamento inutile"], ["check", "Disdetto"]], "title": "SETTIMANA 2"}],
+  ["bignum", {"txt": "10%", "label": "SETTIMANA 3", "sub": "appena entra lo stipendio", "icon": "piggy", "size": 230}],
+  ["hero", {"icon": "chartup", "lines": ["SETTIMANA 4", "GUARDA I RISULTATI"]}],
+  ["split", {"l": {"icon": "wallet", "title": "STIPENDIO", "value": "1.500 €", "sub": "al mese", "good": false}, "r": {"icon": "piggy", "title": "10% DA PARTE", "value": "150 €", "sub": "ogni mese", "good": true}, "foot": "ESEMPIO IPOTETICO"}],
+  ["words", {"icon": "star", "lines": ["NON SERVE", "CAMBIARE VITA"]}],
+  ["cta", {"title": "Ci stai?", "sub": "Scrivi ci sto e salva il video"}]
+ ]
+}

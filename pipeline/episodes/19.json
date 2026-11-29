@@ -1,0 +1,27 @@
+{
+ "id": 19,
+ "tag": "3 NUMERI",
+ "theme": "blue",
+ "sentences": [
+  "Se non conosci questi tre numeri, non controlli i tuoi soldi.",
+  ["Numero uno: quanto entra ogni mese. Esempio: 1.500 €.", "Numero uno: quanto entra ogni mese. Esempio: millecinquecento euro."],
+  ["Numero due: le spese fisse. Esempio: 900 €, il 60% dell'entrata.", "Numero due: le spese fisse. Esempio: novecento euro, il sessanta per cento dell'entrata."],
+  ["Numero tre: quanto ti resta. 600 €, il 40%.", "Numero tre: quanto ti resta. Seicento euro, il quaranta per cento."],
+  "Il tuo obiettivo è far crescere il terzo numero.",
+  ["Anche solo 50 € in più al mese sono 600 € in un anno.", "Anche solo cinquanta euro in più al mese sono seicento euro in un anno."],
+  "Calcolali stasera: bastano cinque minuti e una calcolatrice.",
+  "Li hai mai calcolati? Rispondi sì o no nei commenti e salva il video."
+ ],
+ "caption": "I 3 numeri dei tuoi soldi: entrate, spese fisse, quanto ti resta (esempio con 1.500 € al mese).",
+ "post": "I 3 numeri da conoscere sui tuoi soldi: entrate, spese fisse, quanto ti resta (esempio ipotetico con 1.500 € al mese). Li hai mai calcolati? Sì o no 👇 #soldi #educazionefinanziaria #budget #risparmio #mentalitàfinanziaria #imparacontiktok",
+ "scenes": [
+  ["question", {"lines": ["I TRE NUMERI", "DEI TUOI SOLDI"]}],
+  ["bignum", {"txt": "1.500 €", "label": "NUMERO 1: ENTRATE", "sub": "ogni mese, esempio", "icon": "wallet", "size": 230}],
+  ["bars", {"items": [["Entrate", 1500, 3], ["Spese fisse", 900, 0]], "suf": " €", "title": "NUMERO 2: SPESE FISSE", "sub": "il 60% dell'entrata", "max": 1600}],
+  ["bignum", {"from": 0, "to": 600, "suf": " €", "label": "NUMERO 3: QUANTO RESTA", "sub": "il 40% dell'entrata", "icon": "piggy", "warn": 0}],
+  ["hero", {"icon": "chartup", "lines": ["FAI CRESCERE", "IL TERZO NUMERO"]}],
+  ["split", {"l": {"icon": "coin", "title": "IN PIÙ AL MESE", "value": "50 €", "sub": "piccolo passo", "good": false}, "r": {"icon": "calendar", "title": "IN UN ANNO", "value": "600 €", "sub": "50 € x 12 mesi", "good": true}, "foot": "ESEMPIO IPOTETICO"}],
+  ["hero", {"icon": "clock", "lines": ["BASTANO 5 MINUTI", "E UNA CALCOLATRICE"]}],
+  ["cta", {"title": "Li hai calcolati?", "sub": "Sì o no, e salva il video"}]
+ ]
+}
