@@ -1,0 +1,172 @@
+{
+ "id": 20,
+ "tag": "CANONE CONTO",
+ "theme": "green",
+ "sentences": [
+  "Stai pagando per tenere i tuoi soldi in banca?",
+  "Molti conti costano ogni mese: canone, carta, bonifici.",
+  [
+   "Esempio: 5 € al mese.",
+   "Esempio: cinque euro al mese."
+  ],
+  [
+   "Sono 60 € all'anno.",
+   "Sono sessanta euro all'anno."
+  ],
+  [
+   "In dieci anni, 600 €, senza accorgertene.",
+   "In dieci anni, seicento euro, senza accorgertene."
+  ],
+  "Primo passo: apri l'estratto conto e cerca le voci canone e commissioni.",
+  "Secondo: confronta, perché esistono conti a canone zero.",
+  "Cambiare conto, se ti conviene, può farti risparmiare centinaia di euro.",
+  "Quanto paghi tu al mese per il conto? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Canone del conto: 5 euro al mese sono 600 euro in 10 anni.",
+ "post": "Canone del conto: 5 € al mese = 60 € all'anno = 600 € in 10 anni (esempio ipotetico). Quanto paghi tu? Scrivilo 👇 #soldi #risparmiare #educazionefinanziaria #finanzapersonale #mentalitàfinanziaria #imparacontiktok",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "PAGHI PER TENERE",
+     "I SOLDI IN BANCA?"
+    ]
+   }
+  ],
+  [
+   "icons",
+   {
+    "items": [
+     [
+      "wallet",
+      "Canone"
+     ],
+     [
+      "bag",
+      "Carta"
+     ],
+     [
+      "bolt",
+      "Bonifici"
+     ]
+    ],
+    "title": "COSTI DEL CONTO",
+    "sub": "ogni mese, quasi invisibili"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "to": 5,
+    "suf": " €",
+    "label": "AL MESE",
+    "sub": "esempio ipotetico",
+    "icon": "wallet",
+    "warn": 1
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "wallet",
+     "title": "AL MESE",
+     "value": "5 €",
+     "sub": "sembra poco",
+     "good": true
+    },
+    "r": {
+     "icon": "calendar",
+     "title": "ALL'ANNO",
+     "value": "60 €",
+     "sub": "5 € × 12 mesi",
+     "good": false
+    }
+   }
+  ],
+  [
+   "bars",
+   {
+    "items": [
+     [
+      "1 anno",
+      60,
+      2
+     ],
+     [
+      "5 anni",
+      300,
+      3
+     ],
+     [
+      "10 anni",
+      600,
+      0
+     ]
+    ],
+    "suf": " €",
+    "title": "QUANTO PAGHI",
+    "sub": "stesso canone, ogni anno",
+    "max": 620
+   }
+  ],
+  [
+   "list",
+   {
+    "items": [
+     [
+      "check",
+      "Apri l'estratto conto"
+     ],
+     [
+      "check",
+      "Cerca il canone"
+     ],
+     [
+      "check",
+      "Cerca le commissioni"
+     ]
+    ],
+    "title": "PRIMO PASSO"
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "cross",
+     "title": "CONTO CARO",
+     "value": "60 €",
+     "sub": "all'anno, esempio",
+     "good": false
+    },
+    "r": {
+     "icon": "check",
+     "title": "CANONE ZERO",
+     "value": "0 €",
+     "sub": "se fa per te",
+     "good": true
+    }
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "piggy",
+    "coins": true,
+    "lines": [
+     "CONFRONTA E SCEGLI",
+     "IL CONTO GIUSTO"
+    ]
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "Quanto paghi tu?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}

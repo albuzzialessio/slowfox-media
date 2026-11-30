@@ -1,0 +1,151 @@
+{
+ "id": 21,
+ "tag": "10 € AL GIORNO",
+ "theme": "red",
+ "sentences": [
+  [
+   "10 € al giorno sembrano niente. Sono 3.650 € all'anno.",
+   "Dieci euro al giorno sembrano niente. Sono tremilaseicentocinquanta euro all'anno."
+  ],
+  "Un caffè, uno snack, una consegna a casa: ed eccoli.",
+  [
+   "In un mese sono 300 €.",
+   "In un mese sono trecento euro."
+  ],
+  [
+   "In un anno, 3.650 €.",
+   "In un anno, tremilaseicentocinquanta euro."
+  ],
+  "Con quella cifra paghi una vacanza, oppure costruisci un fondo di emergenza.",
+  [
+   "Non devi rinunciare a tutto: dimezza. 5 € al giorno sono 1.825 € all'anno.",
+   "Non devi rinunciare a tutto: dimezza. Cinque euro al giorno sono milleottocentoventicinque euro all'anno."
+  ],
+  "Per una settimana, segna ogni piccola spesa.",
+  "Vedrai dove vanno davvero i tuoi soldi.",
+  "Quale piccola spesa taglieresti tu? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "10 euro al giorno sono 3.650 euro all'anno: dove finiscono i tuoi soldi?",
+ "post": "10 € al giorno = 300 € al mese = 3.650 € all'anno (esempio). Quale piccola spesa taglieresti tu? Scrivilo 👇 #soldi #risparmiare #educazionefinanziaria #finanzapersonale #mentalitàfinanziaria #imparacontiktok",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "10 € AL GIORNO",
+     "SEMBRANO NIENTE"
+    ]
+   }
+  ],
+  [
+   "icons",
+   {
+    "items": [
+     [
+      "coin",
+      "Caffè"
+     ],
+     [
+      "bag",
+      "Snack"
+     ],
+     [
+      "cart",
+      "Delivery"
+     ]
+    ],
+    "title": "PICCOLE SPESE",
+    "sub": "che non senti passare"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 300,
+    "suf": " €",
+    "label": "IN UN MESE",
+    "sub": "10 € × 30 giorni",
+    "icon": "wallet",
+    "warn": 1
+   }
+  ],
+  [
+   "bignum",
+   {
+    "txt": "3.650 €",
+    "label": "IN UN ANNO",
+    "sub": "10 € × 365 giorni",
+    "icon": "calendar",
+    "size": 230
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "piggy",
+    "coins": true,
+    "lines": [
+     "UNA VACANZA O",
+     "FONDO EMERGENZA"
+    ]
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "coin",
+     "title": "10 € AL GIORNO",
+     "value": "3.650 €",
+     "sub": "all'anno",
+     "good": false
+    },
+    "r": {
+     "icon": "coin",
+     "title": "5 € AL GIORNO",
+     "value": "1.825 €",
+     "sub": "all'anno",
+     "good": true
+    }
+   }
+  ],
+  [
+   "list",
+   {
+    "items": [
+     [
+      "check",
+      "Segna ogni spesa"
+     ],
+     [
+      "check",
+      "Per 7 giorni"
+     ],
+     [
+      "check",
+      "Guarda i totali"
+     ]
+    ],
+    "title": "PROVA COSÌ"
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "info",
+    "lines": [
+     "VEDRAI DOVE VANNO",
+     "DAVVERO I SOLDI"
+    ]
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "Cosa taglieresti?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}
