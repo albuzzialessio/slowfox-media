@@ -1,0 +1,147 @@
+{
+ "id": 22,
+ "tag": "REGALI DI NATALE",
+ "theme": "gold",
+ "sentences": [
+  "Natale è vicino: stai per spendere più di quanto pensi?",
+  "Tra regali, cene e piccole spese, il conto si svuota a gennaio.",
+  [
+   "Esempio: 10 regali da 40 € fanno 400 €.",
+   "Esempio: dieci regali da quaranta euro fanno quattrocento euro."
+  ],
+  "Prima regola: un budget per ogni persona.",
+  [
+   "Con 25 € a regalo, i dieci regali costano 250 €.",
+   "Con venticinque euro a regalo, i dieci regali costano duecentocinquanta euro."
+  ],
+  [
+   "Risparmi 150 € e il pensiero conta uguale.",
+   "Risparmi centocinquanta euro e il pensiero conta uguale."
+  ],
+  "Seconda regola: scrivi la lista dei nomi prima di comprare.",
+  "Terza: se non è in lista, aspetta ventiquattro ore.",
+  "Quanto spendi tu di solito per i regali? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Regali di Natale: 10 regali da 40 euro sono 400 euro. Con un budget ne risparmi 150.",
+ "post": "Regali di Natale: 10 × 40 € = 400 €, con budget da 25 € = 250 € (esempio ipotetico). Quanto spendi tu? Scrivilo 👇 #natale #regali #risparmiare #soldi #educazionefinanziaria #finanzapersonale",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "NATALE STA PER",
+     "COSTARTI CARO?"
+    ]
+   }
+  ],
+  [
+   "icons",
+   {
+    "items": [
+     [
+      "bag",
+      "Regali"
+     ],
+     [
+      "cart",
+      "Cene"
+     ],
+     [
+      "coin",
+      "Extra"
+     ]
+    ],
+    "title": "SPESE DI DICEMBRE",
+    "sub": "piccole, ma si sommano"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 400,
+    "suf": " €",
+    "label": "10 REGALI × 40 €",
+    "sub": "esempio ipotetico",
+    "icon": "bag",
+    "warn": 1
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "user",
+    "lines": [
+     "UN BUDGET PER",
+     "OGNI PERSONA"
+    ]
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "cross",
+     "title": "40 € A REGALO",
+     "value": "400 €",
+     "sub": "10 regali",
+     "good": false
+    },
+    "r": {
+     "icon": "check",
+     "title": "25 € A REGALO",
+     "value": "250 €",
+     "sub": "10 regali",
+     "good": true
+    }
+   }
+  ],
+  [
+   "bignum",
+   {
+    "txt": "150 €",
+    "label": "RISPARMIATI",
+    "sub": "400 € − 250 €",
+    "icon": "piggy",
+    "size": 230
+   }
+  ],
+  [
+   "list",
+   {
+    "items": [
+     [
+      "check",
+      "Scrivi i nomi"
+     ],
+     [
+      "check",
+      "Segna il budget"
+     ],
+     [
+      "check",
+      "Compra solo quello"
+     ]
+    ],
+    "title": "PRIMA DI COMPRARE"
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "clock",
+    "lines": [
+     "NON È IN LISTA?",
+     "ASPETTA 24 ORE"
+    ]
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "Quanto spendi tu?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}

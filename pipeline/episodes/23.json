@@ -1,0 +1,144 @@
+{
+ "id": 23,
+ "tag": "PAGARE A RATE",
+ "theme": "red",
+ "sentences": [
+  "Pagare a rate non significa pagare meno.",
+  [
+   "Una rata da 30 € sembra niente.",
+   "Una rata da trenta euro sembra niente."
+  ],
+  [
+   "Ma se ne hai cinque, sono 150 € al mese.",
+   "Ma se ne hai cinque, sono centocinquanta euro al mese."
+  ],
+  [
+   "In un anno, 1.800 € già impegnati.",
+   "In un anno, milleottocento euro già impegnati."
+  ],
+  "Soldi che non puoi più usare per altro.",
+  "Regola: prima di rateizzare, chiediti se lo compreresti pagandolo subito.",
+  [
+   "Se la risposta è no, aspetta e metti da parte quei 150 € al mese.",
+   "Se la risposta è no, aspetta e metti da parte quei centocinquanta euro al mese."
+  ],
+  "Quante rate stai pagando adesso? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Pagare a rate non è pagare meno: 5 rate da 30 euro sono 1.800 euro all'anno.",
+ "post": "5 rate da 30 € = 150 € al mese = 1.800 € all'anno già impegnati (esempio ipotetico). Quante ne paghi tu? Scrivilo 👇 #rate #soldi #risparmiare #educazionefinanziaria #finanzapersonale #imparacontiktok",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "PAGARE A RATE",
+     "NON È PAGARE MENO"
+    ]
+   }
+  ],
+  [
+   "bignum",
+   {
+    "to": 30,
+    "suf": " €",
+    "label": "UNA RATA AL MESE",
+    "sub": "sembra niente",
+    "icon": "wallet"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 150,
+    "suf": " €",
+    "label": "AL MESE",
+    "sub": "5 rate × 30 €",
+    "icon": "calendar",
+    "warn": 1
+   }
+  ],
+  [
+   "bars",
+   {
+    "items": [
+     [
+      "1 mese",
+      150,
+      2
+     ],
+     [
+      "6 mesi",
+      900,
+      3
+     ],
+     [
+      "12 mesi",
+      1800,
+      0
+     ]
+    ],
+    "suf": " €",
+    "title": "GIÀ IMPEGNATI",
+    "sub": "5 rate da 30 €",
+    "max": 1850
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "wallet",
+    "lines": [
+     "SOLDI CHE NON",
+     "PUOI USARE ALTROVE"
+    ]
+   }
+  ],
+  [
+   "list",
+   {
+    "items": [
+     [
+      "check",
+      "Ti serve davvero?"
+     ],
+     [
+      "check",
+      "Lo pagheresti subito?"
+     ],
+     [
+      "check",
+      "Se no, aspetta"
+     ]
+    ],
+    "title": "PRIMA DI RATEIZZARE"
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "cross",
+     "title": "RATE",
+     "value": "−150 €",
+     "sub": "al mese",
+     "good": false
+    },
+    "r": {
+     "icon": "check",
+     "title": "METTI DA PARTE",
+     "value": "+150 €",
+     "sub": "al mese",
+     "good": true
+    }
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "Quante rate paghi?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}
