@@ -1,0 +1,211 @@
+{
+ "id": 25,
+ "tag": "TREDICESIMA",
+ "theme": "gold",
+ "sentences": [
+  "La tredicesima sta per arrivare: sai già dove finirà?",
+  "Se non decidi tu, sparisce tra regali, cene e saldi.",
+  [
+   "Esempio ipotetico: una tredicesima da 1.500 €.",
+   "Esempio ipotetico: una tredicesima da millecinquecento euro."
+  ],
+  [
+   "Metà, 750 €, vanno subito da parte.",
+   "Metà, settecentocinquanta euro, vanno subito da parte."
+  ],
+  [
+   "Il 30%, 450 €, per regali e feste.",
+   "Il trenta per cento, quattrocentocinquanta euro, per regali e feste."
+  ],
+  [
+   "Il 20%, 300 €, per te, senza sensi di colpa.",
+   "Il venti per cento, trecento euro, per te, senza sensi di colpa."
+  ],
+  [
+   "Così a gennaio hai ancora 750 € e hai festeggiato lo stesso.",
+   "Così a gennaio hai ancora settecentocinquanta euro e hai festeggiato lo stesso."
+  ],
+  "Decidi il piano prima che arrivi, non dopo.",
+  "Dove finisce la tua tredicesima? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "La tredicesima sta arrivando: 1.500 euro, e un piano per non farli sparire.",
+ "post": "Tredicesima da 1.500 € (esempio): 750 da parte, 450 per feste e regali, 300 per te. Tu dove la metti? Scrivilo 👇 #tredicesima #soldi #risparmiare #educazionefinanziaria #finanzapersonale #imparacontiktok",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "LA TREDICESIMA",
+     "STA ARRIVANDO"
+    ]
+   }
+  ],
+  [
+   "icons",
+   {
+    "items": [
+     [
+      "bag",
+      "Regali"
+     ],
+     [
+      "heart",
+      "Cene"
+     ],
+     [
+      "cart",
+      "Saldi"
+     ]
+    ],
+    "title": "DOVE SPARISCE",
+    "sub": "se non decidi tu"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 1500,
+    "suf": " €",
+    "label": "TREDICESIMA",
+    "sub": "esempio ipotetico",
+    "icon": "wallet"
+   }
+  ],
+  [
+   "donut",
+   {
+    "parts": [
+     [
+      "Da parte",
+      50,
+      2
+     ],
+     [
+      "Regali e feste",
+      30,
+      1
+     ],
+     [
+      "Per te",
+      20,
+      0
+     ]
+    ],
+    "hl": 0,
+    "center": "750 €",
+    "csub": "DA PARTE",
+    "icons": [
+     [
+      "piggy",
+      "Risparmio"
+     ],
+     [
+      "shield",
+      "Emergenza"
+     ]
+    ]
+   }
+  ],
+  [
+   "donut",
+   {
+    "parts": [
+     [
+      "Da parte",
+      50,
+      2
+     ],
+     [
+      "Regali e feste",
+      30,
+      1
+     ],
+     [
+      "Per te",
+      20,
+      0
+     ]
+    ],
+    "hl": 1,
+    "center": "450 €",
+    "csub": "REGALI E FESTE",
+    "anim": false,
+    "icons": [
+     [
+      "bag",
+      "Regali"
+     ],
+     [
+      "heart",
+      "Cene"
+     ]
+    ]
+   }
+  ],
+  [
+   "donut",
+   {
+    "parts": [
+     [
+      "Da parte",
+      50,
+      2
+     ],
+     [
+      "Regali e feste",
+      30,
+      1
+     ],
+     [
+      "Per te",
+      20,
+      0
+     ]
+    ],
+    "hl": 2,
+    "center": "300 €",
+    "csub": "PER TE",
+    "anim": false,
+    "icons": [
+     [
+      "star",
+      "Un regalo"
+     ],
+     [
+      "gamepad",
+      "Svago"
+     ]
+    ]
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "piggy",
+    "coins": true,
+    "lines": [
+     "A GENNAIO HAI",
+     "ANCORA 750 €"
+    ]
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "calendar",
+    "lines": [
+     "DECIDI PRIMA",
+     "NON DOPO"
+    ]
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "Dove la metti?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}

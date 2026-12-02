@@ -1,0 +1,155 @@
+{
+ "id": 24,
+ "tag": "GRATTA E VINCI",
+ "theme": "purple",
+ "sentences": [
+  [
+   "5 € a settimana sembrano un gioco. Sono 260 € all'anno.",
+   "Cinque euro a settimana sembrano un gioco. Sono duecentosessanta euro all'anno."
+  ],
+  "Un gratta e vinci, un biglietto, una schedina: ed eccoli.",
+  [
+   "In dieci anni, 2.600 €.",
+   "In dieci anni, duemilaseicento euro."
+  ],
+  "In media, chi gioca spende più di quanto vince.",
+  [
+   "Con 2.600 € ti fai un fondo di emergenza o una vacanza.",
+   "Con duemilaseicento euro ti fai un fondo di emergenza o una vacanza."
+  ],
+  [
+   "Non devi smettere: fissa un tetto. 1 € a settimana sono 52 € all'anno.",
+   "Non devi smettere: fissa un tetto. Un euro a settimana sono cinquantadue euro all'anno."
+  ],
+  [
+   "Il resto, 208 € all'anno, mettilo da parte.",
+   "Il resto, duecentotto euro all'anno, mettilo da parte."
+  ],
+  "Tre regole: un tetto fisso, gioca solo quello che puoi perdere, il resto da parte.",
+  "Quanto spendi tu a settimana? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "5 euro a settimana sono 260 euro all'anno: quanto ti costa il gioco?",
+ "post": "5 € a settimana = 260 € all'anno = 2.600 € in 10 anni (esempio). Quanto spendi tu a settimana? Scrivilo 👇 #soldi #risparmiare #educazionefinanziaria #finanzapersonale #mentalitàfinanziaria #imparacontiktok",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "5 € A SETTIMANA",
+     "SEMBRANO UN GIOCO"
+    ]
+   }
+  ],
+  [
+   "icons",
+   {
+    "items": [
+     [
+      "star",
+      "Gratta e vinci"
+     ],
+     [
+      "coin",
+      "Biglietto"
+     ],
+     [
+      "gamepad",
+      "Schedina"
+     ]
+    ],
+    "title": "PICCOLI GIOCHI",
+    "sub": "che non senti passare"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 2600,
+    "suf": " €",
+    "label": "IN DIECI ANNI",
+    "sub": "5 € × 52 settimane × 10",
+    "icon": "calendar",
+    "warn": 1
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "info",
+    "lines": [
+     "IN MEDIA",
+     "SI SPENDE PIÙ",
+     "DI QUANTO SI VINCE"
+    ]
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "piggy",
+    "coins": true,
+    "lines": [
+     "UN FONDO EMERGENZA",
+     "O UNA VACANZA"
+    ]
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "coin",
+     "title": "5 € A SETTIMANA",
+     "value": "260 €",
+     "sub": "all'anno",
+     "good": false
+    },
+    "r": {
+     "icon": "check",
+     "title": "1 € A SETTIMANA",
+     "value": "52 €",
+     "sub": "all'anno",
+     "good": true
+    }
+   }
+  ],
+  [
+   "bignum",
+   {
+    "txt": "208 €",
+    "label": "DA METTERE DA PARTE",
+    "sub": "ogni anno",
+    "icon": "piggy",
+    "size": 230
+   }
+  ],
+  [
+   "list",
+   {
+    "items": [
+     [
+      "check",
+      "Un tetto fisso"
+     ],
+     [
+      "check",
+      "Solo ciò che puoi perdere"
+     ],
+     [
+      "check",
+      "Il resto da parte"
+     ]
+    ],
+    "title": "TRE REGOLE"
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "Quanto spendi tu?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}
