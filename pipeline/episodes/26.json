@@ -1,0 +1,162 @@
+{
+ "id": 26,
+ "tag": "SALDI",
+ "theme": "red",
+ "sentences": [
+  "Hai comprato a metà prezzo e pensi di aver risparmiato?",
+  "Scusa, ma non hai risparmiato niente.",
+  [
+   "Esempio: una giacca da 100 €, scontata del 50%.",
+   "Esempio: una giacca da cento euro, scontata del cinquanta per cento."
+  ],
+  [
+   "Paghi 50 €, e quei 50 € escono dal tuo conto.",
+   "Paghi cinquanta euro, e quei cinquanta euro escono dal tuo conto."
+  ],
+  "Risparmiare significa non spendere, non spendere meno.",
+  [
+   "Se non la compravi, quei 50 € restavano tuoi.",
+   "Se non la compravi, quei cinquanta euro restavano tuoi."
+  ],
+  [
+   "Tre saldi da 50 € sono 150 € in meno sul conto.",
+   "Tre saldi da cinquanta euro sono centocinquanta euro in meno sul conto."
+  ],
+  "Prima di comprare chiediti: la volevo anche senza sconto?",
+  "Se la risposta è no, lo sconto è solo una spesa in più.",
+  "Quanto hai speso nei saldi quest'anno? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Sconto 50%: hai davvero risparmiato?",
+ "post": "Giacca da 100 € al 50%: non risparmi 50 €, ne spendi 50 (esempio). Quanto hai speso nei saldi? Scrivilo 👇 #saldi #sconti #soldi #risparmiare #finanzapersonale #mentalità",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "SCONTO 50%:",
+     "HAI RISPARMIATO?"
+    ]
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "cross",
+    "lines": [
+     "NON HAI",
+     "RISPARMIATO NIENTE"
+    ]
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 100,
+    "suf": " €",
+    "label": "GIACCA AL 50%",
+    "sub": "esempio",
+    "icon": "bag"
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "bag",
+     "title": "SE COMPRI",
+     "value": "-50 €",
+     "sub": "escono dal conto",
+     "good": false
+    },
+    "r": {
+     "icon": "piggy",
+     "title": "SE NON COMPRI",
+     "value": "+50 €",
+     "sub": "restano tuoi",
+     "good": true
+    },
+    "foot": "SU UNA GIACCA DA 100 €"
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "wallet",
+    "lines": [
+     "RISPARMIARE È",
+     "NON SPENDERE"
+    ]
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "piggy",
+    "coins": true,
+    "lines": [
+     "50 € ANCORA",
+     "NEL TUO CONTO"
+    ]
+   }
+  ],
+  [
+   "bars",
+   {
+    "items": [
+     [
+      "1 saldo",
+      50,
+      0
+     ],
+     [
+      "2 saldi",
+      100,
+      1
+     ],
+     [
+      "3 saldi",
+      150,
+      2
+     ]
+    ],
+    "suf": " €",
+    "title": "USCITI DAL CONTO",
+    "sub": "saldi da 50 €",
+    "max": 150
+   }
+  ],
+  [
+   "question",
+   {
+    "lines": [
+     "LA VOLEVI ANCHE",
+     "SENZA SCONTO?"
+    ]
+   }
+  ],
+  [
+   "list",
+   {
+    "title": "LA REGOLA",
+    "items": [
+     [
+      "check",
+      "Sì: compra pure"
+     ],
+     [
+      "cross",
+      "No: è solo spesa"
+     ]
+    ]
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "Quanto hai speso?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}
