@@ -1,0 +1,181 @@
+{
+ "id": 27,
+ "tag": "SFIDA 52 SETTIMANE",
+ "theme": "green",
+ "sentences": [
+  [
+   "Parti da 1 € e a fine anno hai 1.378 € da parte.",
+   "Parti da un euro e a fine anno hai milletrecentosettantotto euro da parte."
+  ],
+  [
+   "Si chiama la sfida delle 52 settimane.",
+   "Si chiama la sfida delle cinquantadue settimane."
+  ],
+  "Prima settimana un euro, seconda due euro, terza tre euro.",
+  "Ogni settimana metti un euro in più, per un anno intero.",
+  [
+   "Il primo mese sono solo 10 €: quasi non lo senti.",
+   "Il primo mese sono solo dieci euro: quasi non lo senti."
+  ],
+  [
+   "All'ultima settimana ne metti 52, e in totale sono 1.378 €.",
+   "All'ultima settimana ne metti cinquantadue, e in totale sono milletrecentosettantotto euro."
+  ],
+  "Non è magia: è la somma dei numeri da uno a cinquantadue.",
+  "Troppo pesante verso la fine? Fai al contrario.",
+  [
+   "Parti da 52 € e scendi: a dicembre, con le spese delle feste, ne versi solo 1.",
+   "Parti da cinquantadue euro e scendi: a dicembre, con le spese delle feste, ne versi solo uno."
+  ],
+  "Metti i soldi su un conto separato, così non li tocchi.",
+  "Chi parte questa settimana? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Sfida 52 settimane: parti da 1 euro e arrivi a 1.378",
+ "post": "Sfida 52 settimane: 1 € la prima settimana, 2 € la seconda... a fine anno 1.378 € (esempio). Chi parte con me? Scrivilo 👇 #sfida52settimane #risparmiare #soldi #finanzapersonale #salvadanaio #mentalitàfinanziaria",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "PARTI DA 1 €",
+     "E ARRIVI A 1.378 €"
+    ]
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "calendar",
+    "lines": [
+     "SFIDA DELLE",
+     "52 SETTIMANE"
+    ]
+   }
+  ],
+  [
+   "list",
+   {
+    "title": "LE PRIME 3 SETTIMANE",
+    "items": [
+     [
+      "check",
+      "Settimana 1: 1 €"
+     ],
+     [
+      "check",
+      "Settimana 2: 2 €"
+     ],
+     [
+      "check",
+      "Settimana 3: 3 €"
+     ]
+    ]
+   }
+  ],
+  [
+   "bars",
+   {
+    "items": [
+     [
+      "Sett. 1",
+      1,
+      0
+     ],
+     [
+      "Sett. 26",
+      26,
+      1
+     ],
+     [
+      "Sett. 52",
+      52,
+      2
+     ]
+    ],
+    "suf": " €",
+    "title": "QUANTO METTI",
+    "sub": "ogni settimana",
+    "max": 52
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 10,
+    "suf": " €",
+    "label": "IL PRIMO MESE",
+    "sub": "1 + 2 + 3 + 4",
+    "icon": "coin"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 1378,
+    "suf": " €",
+    "label": "A FINE ANNO",
+    "sub": "somma da 1 a 52",
+    "icon": "piggy"
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "info",
+    "lines": [
+     "NON È MAGIA:",
+     "È UNA SOMMA"
+    ]
+   }
+  ],
+  [
+   "question",
+   {
+    "lines": [
+     "TROPPO PESANTE",
+     "A FINE ANNO?"
+    ]
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "calendar",
+     "title": "CLASSICA",
+     "value": "1-52 €",
+     "sub": "a dicembre: 52 €",
+     "good": false
+    },
+    "r": {
+     "icon": "check",
+     "title": "AL CONTRARIO",
+     "value": "52-1 €",
+     "sub": "a dicembre: 1 €",
+     "good": true
+    },
+    "foot": "STESSO TOTALE: 1.378 €"
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "piggy",
+    "coins": true,
+    "lines": [
+     "UN CONTO A PARTE",
+     "NON LO TOCCHI"
+    ]
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "Chi parte oggi?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}
