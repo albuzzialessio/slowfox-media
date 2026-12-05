@@ -1,0 +1,175 @@
+{
+ "id": 28,
+ "tag": "BOLLETTE",
+ "theme": "blue",
+ "sentences": [
+  "Quando hai controllato l'ultima volta la bolletta di luce e gas?",
+  "Se non te lo ricordi, probabilmente paghi più del necessario.",
+  [
+   "Esempio: bolletta da 120 € al mese, un'offerta migliore ti fa risparmiare 15 €.",
+   "Esempio: bolletta da centoventi euro al mese, un'offerta migliore ti fa risparmiare quindici euro."
+  ],
+  [
+   "Quindici euro al mese sono 180 € all'anno.",
+   "Quindici euro al mese sono centottanta euro all'anno."
+  ],
+  [
+   "E in dieci anni sono 1.800 €, senza cambiare le tue abitudini.",
+   "E in dieci anni sono milleottocento euro, senza cambiare le tue abitudini."
+  ],
+  "Ci vogliono solo dieci minuti, una bolletta e un po' di attenzione.",
+  "Passo uno: prendi l'ultima bolletta e guarda il prezzo dell'energia.",
+  [
+   "Passo due: confronta le offerte sul Portale Offerte, il sito ufficiale ARERA.",
+   "Passo due: confronta le offerte sul Portale Offerte, il sito ufficiale Arera."
+  ],
+  "Passo tre: leggi bene prezzo fisso o variabile, durata e costi extra.",
+  "Poi metti un promemoria: ricontrolla una volta all'anno.",
+  "Quanto paghi tu di luce e gas? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Bolletta luce e gas: quando l'hai controllata l'ultima volta?",
+ "post": "Bolletta luce e gas: 15 € al mese in meno sono 180 € all'anno (esempio ipotetico). Quanto paghi tu? Scrivilo 👇 #bollette #risparmiare #luceegas #soldi #risparmio #mentalitàfinanziaria",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "BOLLETTA LUCE E GAS:",
+     "L'HAI CONTROLLATA?"
+    ]
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "bolt",
+    "lines": [
+     "PAGHI PIÙ",
+     "DEL NECESSARIO?"
+    ]
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "bolt",
+     "title": "OGGI",
+     "value": "120 €",
+     "sub": "al mese",
+     "good": false
+    },
+    "r": {
+     "icon": "check",
+     "title": "CONFRONTATA",
+     "value": "105 €",
+     "sub": "al mese",
+     "good": true
+    },
+    "foot": "RISPARMI 15 € AL MESE"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 180,
+    "suf": " €",
+    "label": "RISPARMI ALL'ANNO",
+    "sub": "15 € x 12 mesi",
+    "icon": "piggy"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 1800,
+    "suf": " €",
+    "label": "IN 10 ANNI",
+    "sub": "esempio ipotetico",
+    "icon": "coin"
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "clock",
+    "lines": [
+     "BASTANO",
+     "10 MINUTI"
+    ]
+   }
+  ],
+  [
+   "list",
+   {
+    "title": "PASSO 1",
+    "items": [
+     [
+      "check",
+      "Prendi l'ultima bolletta"
+     ],
+     [
+      "check",
+      "Cerca il prezzo energia"
+     ]
+    ]
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "info",
+    "lines": [
+     "PORTALE OFFERTE",
+     "SITO UFFICIALE ARERA"
+    ]
+   }
+  ],
+  [
+   "list",
+   {
+    "title": "PASSO 3: LEGGI",
+    "items": [
+     [
+      "check",
+      "Prezzo fisso o variabile"
+     ],
+     [
+      "check",
+      "Durata del contratto"
+     ],
+     [
+      "check",
+      "Costi extra"
+     ]
+    ]
+   }
+  ],
+  [
+   "calendar",
+   {
+    "marks": [
+     [
+      12,
+      [
+       90,
+       235,
+       150
+      ]
+     ]
+    ],
+    "label": "UNA VOLTA L'ANNO",
+    "sub": "metti il promemoria"
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "Quanto paghi tu?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}
