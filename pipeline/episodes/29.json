@@ -1,0 +1,176 @@
+{
+ "id": 29,
+ "tag": "ARROTONDAMENTO",
+ "theme": "purple",
+ "sentences": [
+  [
+   "Arrotonda ogni spesa e a fine anno trovi 2.190 €.",
+   "Arrotonda ogni spesa e a fine anno trovi duemilacentonovanta euro."
+  ],
+  "Si chiama il metodo dell'arrotondamento, e quasi non te ne accorgi.",
+  "Ogni volta che paghi, arrotondi al multiplo di cinque euro successivo.",
+  [
+   "Spendi 13,20 €? Arrotondi a 15 € e metti 1,80 € da parte.",
+   "Spendi tredici euro e venti? Arrotondi a quindici euro e metti un euro e ottanta da parte."
+  ],
+  [
+   "Facciamo che sia circa 2 € a pagamento: con 3 pagamenti al giorno sono 6 €.",
+   "Facciamo che sia circa due euro a pagamento: con tre pagamenti al giorno sono sei euro."
+  ],
+  [
+   "Sei euro al giorno sono 180 € al mese.",
+   "Sei euro al giorno sono centottanta euro al mese."
+  ],
+  [
+   "E in un anno sono 2.190 €, solo con gli spiccioli.",
+   "E in un anno sono duemilacentonovanta euro, solo con gli spiccioli."
+  ],
+  "Non rinunci a niente: sposti solo la differenza.",
+  "Una volta a settimana trasferisci quello che hai accumulato su un conto separato.",
+  "Così i soldi crescono da soli e non li tocchi.",
+  "Quanto metteresti da parte tu in un anno? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Arrotonda ogni spesa: 6 euro al giorno diventano 2.190 euro all'anno",
+ "post": "Arrotonda ogni spesa ai 5 €: 6 € al giorno = 2.190 € all'anno (esempio ipotetico). Quanto metteresti da parte? Scrivilo 👇 #arrotondamento #risparmiare #soldi #finanzapersonale #salvadanaio #mentalitàfinanziaria",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "ARROTONDA OGNI SPESA",
+     "E TROVI 2.190 €"
+    ]
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "coin",
+    "lines": [
+     "IL METODO DELL'",
+     "ARROTONDAMENTO"
+    ]
+   }
+  ],
+  [
+   "list",
+   {
+    "title": "OGNI VOLTA CHE PAGHI",
+    "items": [
+     [
+      "check",
+      "Arrotonda ai 5 € sopra"
+     ],
+     [
+      "check",
+      "Metti da parte la differenza"
+     ]
+    ]
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "cart",
+     "title": "SPENDI",
+     "value": "13,20 €",
+     "sub": "alla cassa",
+     "good": false
+    },
+    "r": {
+     "icon": "piggy",
+     "title": "ARROTONDI",
+     "value": "15 €",
+     "sub": "1,80 € da parte",
+     "good": true
+    },
+    "foot": "LA DIFFERENZA VA DA PARTE"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 6,
+    "suf": " €",
+    "label": "AL GIORNO",
+    "sub": "3 pagamenti x 2 €",
+    "icon": "wallet"
+   }
+  ],
+  [
+   "icons",
+   {
+    "items": [
+     [
+      "wallet",
+      "6 € AL GIORNO"
+     ],
+     [
+      "calendar",
+      "180 € AL MESE"
+     ]
+    ],
+    "title": "FACCIAMO I CONTI",
+    "sub": "6 € x 30 giorni"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 2190,
+    "suf": " €",
+    "label": "IN UN ANNO",
+    "sub": "6 € x 365, esempio ipotetico",
+    "icon": "piggy"
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "check",
+    "lines": [
+     "NON RINUNCI",
+     "A NIENTE"
+    ]
+   }
+  ],
+  [
+   "calendar",
+   {
+    "marks": [
+     [
+      7,
+      [
+       180,
+       120,
+       255
+      ]
+     ]
+    ],
+    "label": "UNA VOLTA A SETTIMANA",
+    "sub": "sposta su un conto a parte"
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "piggy",
+    "coins": true,
+    "lines": [
+     "I SOLDI CRESCONO",
+     "E NON LI TOCCHI"
+    ]
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "Quanto metti da parte?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}
