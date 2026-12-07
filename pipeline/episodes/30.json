@@ -1,0 +1,48 @@
+{
+ "id": 30,
+ "tag": "SPESA ZERO",
+ "theme": "gold",
+ "sentences": [
+  [
+   "Un giorno a settimana senza spendere: 1.040 € in un anno.",
+   "Un giorno a settimana senza spendere: millequaranta euro in un anno."
+  ],
+  "Si chiama giorno a spesa zero, e non costa nessuna fatica.",
+  [
+   "Per 24 ore non compri niente di superfluo.",
+   "Per ventiquattro ore non compri niente di superfluo."
+  ],
+  "Niente caffè al bar, niente delivery, niente acquisti d'impulso.",
+  "Affitto, bollette e spesa essenziale restano. Tagli solo il resto.",
+  [
+   "Facciamo che in un giorno normale spendi 20 € di extra.",
+   "Facciamo che in un giorno normale spendi venti euro di extra."
+  ],
+  [
+   "Un giorno a spesa zero a settimana sono 20 € rimasti da parte.",
+   "Un giorno a spesa zero a settimana sono venti euro rimasti da parte."
+  ],
+  [
+   "52 settimane per 20 € fanno 1.040 € all'anno.",
+   "Cinquantadue settimane per venti euro fanno millequaranta euro all'anno."
+  ],
+  "Scegli il giorno in cui spendi di più e parti da quello.",
+  "Non è rinuncia, è costanza: un giorno solo, ogni settimana.",
+  "Quale giorno scegli tu? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Un giorno a spesa zero a settimana: 1.040 euro in un anno",
+ "post": "Un giorno a settimana senza spendere: 20 € x 52 = 1.040 € all'anno (esempio ipotetico). Quale giorno scegli? Scrivilo 👇 #spesazero #sfida #risparmiare #soldi #finanzapersonale #mentalitàfinanziaria",
+ "scenes": [
+  ["question", {"lines": ["UN GIORNO SENZA SPESE", "TI FA TROVARE 1.040 €"]}],
+  ["words", {"icon": "calendar", "lines": ["IL GIORNO A", "SPESA ZERO"]}],
+  ["bignum", {"from": 0, "to": 24, "suf": " ore", "label": "SENZA SUPERFLUO", "sub": "niente acquisti extra", "icon": "clock"}],
+  ["list", {"title": "NIENTE DI QUESTO", "items": [["cross", "Caffè al bar"], ["cross", "Delivery"], ["cross", "Acquisti d'impulso"]]}],
+  ["split", {"l": {"icon": "house", "title": "RESTANO", "value": "LE FISSE", "sub": "affitto, bollette, spesa", "good": true}, "r": {"icon": "cart", "title": "SI TAGLIA", "value": "L'EXTRA", "sub": "caffè, delivery, impulso", "good": false}, "foot": "TAGLI SOLO IL SUPERFLUO"}],
+  ["icons", {"items": [["cart", "20 € DI EXTRA"], ["clock", "IN UN GIORNO"]], "title": "ESEMPIO IPOTETICO", "sub": "giorno normale"}],
+  ["calendar", {"marks": [[7, [255, 200, 60]]], "label": "1 GIORNO A SETTIMANA", "sub": "= 20 € rimasti da parte"}],
+  ["bignum", {"from": 0, "to": 1040, "suf": " €", "label": "IN UN ANNO", "sub": "52 settimane x 20 €, ipotetico", "icon": "piggy"}],
+  ["words", {"icon": "question", "lines": ["SCEGLI IL GIORNO", "CHE SPENDI DI PIÙ"]}],
+  ["hero", {"icon": "piggy", "coins": true, "lines": ["NON È RINUNCIA,", "È COSTANZA"]}],
+  ["cta", {"title": "Quale giorno scegli?", "sub": "Scrivilo e salva il video"}]
+ ]
+}
