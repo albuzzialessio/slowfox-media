@@ -1,0 +1,48 @@
+{
+ "id": 31,
+ "tag": "DELIVERY",
+ "theme": "red",
+ "sentences": [
+  [
+   "La consegna a casa ti costa 416 € all'anno.",
+   "La consegna a casa ti costa quattrocentosedici euro all'anno."
+  ],
+  "Non parlo del cibo: parlo solo di quello che paghi in più per farlo arrivare.",
+  "Facciamo che ordini due volte a settimana.",
+  [
+   "Ipotizziamo 4 € tra consegna e servizio a ogni ordine.",
+   "Ipotizziamo quattro euro tra consegna e servizio a ogni ordine."
+  ],
+  [
+   "Due ordini a settimana sono 8 € di extra.",
+   "Due ordini a settimana sono otto euro di extra."
+  ],
+  [
+   "52 settimane per 8 € fanno 416 € all'anno.",
+   "Cinquantadue settimane per otto euro fanno quattrocentosedici euro all'anno."
+  ],
+  "Soldi che non ti mettono niente in più nel piatto.",
+  "Primo trucco: vai a ritirare tu l'ordine, così la consegna non la paghi.",
+  [
+   "Secondo trucco: un ordine in meno a settimana dimezza il costo, 208 € restano a te.",
+   "Secondo trucco: un ordine in meno a settimana dimezza il costo, duecentootto euro restano a te."
+  ],
+  "Terzo trucco: guarda sempre il totale con le spese prima di confermare.",
+  "Quanti ordini fai tu a settimana? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Il delivery: 416 euro all'anno di sola consegna",
+ "post": "Delivery: 4 € di consegna x 2 ordini x 52 settimane = 416 € all'anno (esempio ipotetico). Quanti ordini fai tu? Scrivilo 👇 #delivery #soldi #risparmiare #finanzapersonale #speseinutili #mentalitàfinanziaria",
+ "scenes": [
+  ["question", {"lines": ["LA CONSEGNA A CASA", "TI COSTA 416 € L'ANNO"]}],
+  ["words", {"icon": "bag", "lines": ["NON IL CIBO:", "SOLO LA CONSEGNA"]}],
+  ["bignum", {"from": 0, "to": 2, "suf": " ordini", "label": "A SETTIMANA", "sub": "esempio ipotetico", "icon": "cart"}],
+  ["icons", {"items": [["wallet", "4 € A ORDINE"], ["car", "CONSEGNA E SERVIZIO"]], "title": "ESEMPIO IPOTETICO", "sub": "costo extra"}],
+  ["split", {"l": {"icon": "bag", "title": "2 ORDINI", "value": "x 4 €", "sub": "a settimana", "good": false}, "r": {"icon": "coin", "title": "EXTRA", "value": "8 €", "sub": "a settimana", "good": false}, "foot": "SOLO DI CONSEGNA"}],
+  ["bignum", {"from": 0, "to": 416, "suf": " €", "label": "IN UN ANNO", "sub": "52 settimane x 8 €, ipotetico", "icon": "piggy"}],
+  ["hero", {"icon": "wallet", "coins": false, "lines": ["NIENTE IN PIÙ", "NEL TUO PIATTO"]}],
+  ["list", {"title": "TRUCCO 1", "items": [["check", "Ritira tu l'ordine"], ["check", "Consegna non pagata"]]}],
+  ["bars", {"items": [["Oggi", 416, 0], ["1 ordine in meno", 208, 2]], "suf": " €", "title": "COSTO ALL'ANNO", "sub": "esempio ipotetico", "max": 450}],
+  ["words", {"icon": "cart", "lines": ["GUARDA IL TOTALE", "PRIMA DI CONFERMARE"]}],
+  ["cta", {"title": "Quanti ordini fai?", "sub": "Scrivilo e salva il video"}]
+ ]
+}
