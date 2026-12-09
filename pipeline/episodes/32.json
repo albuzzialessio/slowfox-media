@@ -1,0 +1,54 @@
+{
+ "id": 32,
+ "tag": "PRANZO",
+ "theme": "gold",
+ "sentences": [
+  [
+   "Il pranzo fuori ti costa 2.500 € all'anno.",
+   "Il pranzo fuori ti costa duemilacinquecento euro all'anno."
+  ],
+  "Non è un'esagerazione: bastano due conti semplici.",
+  [
+   "Ipotizziamo 10 € a pranzo, cinque giorni a settimana.",
+   "Ipotizziamo dieci euro a pranzo, cinque giorni a settimana."
+  ],
+  [
+   "Sono 50 € a settimana.",
+   "Sono cinquanta euro a settimana."
+  ],
+  [
+   "Per 50 settimane fanno 2.500 € all'anno.",
+   "Per cinquanta settimane fanno duemilacinquecento euro all'anno."
+  ],
+  [
+   "Lo stesso pranzo portato da casa costa circa 3 €.",
+   "Lo stesso pranzo portato da casa costa circa tre euro."
+  ],
+  [
+   "Differenza: 7 € ogni giorno.",
+   "Differenza: sette euro ogni giorno."
+  ],
+  "Non devi rinunciare a tutto: la sfida è portare il pranzo da casa solo due giorni a settimana.",
+  [
+   "Due giorni per 7 € fanno 14 € a settimana: 700 € all'anno.",
+   "Due giorni per sette euro fanno quattordici euro a settimana: settecento euro all'anno."
+  ],
+  "Prepara la sera prima gli avanzi della cena, così la mattina non perdi tempo.",
+  "Quanti giorni a settimana mangi fuori? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Il pranzo fuori: 2.500 euro all'anno",
+ "post": "Pranzo fuori: 10 € x 5 giorni x 50 settimane = 2.500 € all'anno (esempio ipotetico). Sfida: da casa 2 giorni a settimana = 700 € in più. Quanti giorni mangi fuori? Scrivilo 👇 #pranzo #sfida #risparmiare #soldi #finanzapersonale #mentalitàfinanziaria",
+ "scenes": [
+  ["question", {"lines": ["IL PRANZO FUORI", "COSTA 2.500 € L'ANNO"]}],
+  ["words", {"icon": "clock", "lines": ["BASTANO DUE", "CONTI SEMPLICI"]}],
+  ["bignum", {"from": 0, "to": 10, "suf": " €", "label": "A PRANZO", "sub": "5 giorni a settimana, ipotetico", "icon": "cart"}],
+  ["split", {"l": {"icon": "cart", "title": "5 PRANZI", "value": "x 10 €", "sub": "a settimana", "good": false}, "r": {"icon": "coin", "title": "TOTALE", "value": "50 €", "sub": "a settimana", "good": false}, "foot": "PRANZO FUORI"}],
+  ["bignum", {"from": 0, "to": 2500, "suf": " €", "label": "IN UN ANNO", "sub": "50 settimane x 50 €, ipotetico", "icon": "piggy"}],
+  ["split", {"l": {"icon": "bag", "title": "DA CASA", "value": "3 €", "sub": "a pasto", "good": true}, "r": {"icon": "wallet", "title": "FUORI", "value": "10 €", "sub": "a pasto", "good": false}, "foot": "PRANZO A CONFRONTO"}],
+  ["hero", {"icon": "piggy", "coins": true, "lines": ["7 € DI DIFFERENZA", "OGNI GIORNO"]}],
+  ["list", {"title": "LA SFIDA", "items": [["check", "Da casa 2 giorni"], ["check", "Gli altri come sempre"]]}],
+  ["bars", {"items": [["Oggi", 2500, 0], ["Con la sfida", 1800, 2]], "suf": " €", "title": "COSTO ALL'ANNO", "sub": "risparmi 700 €, ipotetico", "max": 2700}],
+  ["words", {"icon": "heart", "lines": ["PREPARA LA SERA", "IL PRANZO DOMANI"]}],
+  ["cta", {"title": "Quanti giorni fuori?", "sub": "Scrivilo e salva il video"}]
+ ]
+}
