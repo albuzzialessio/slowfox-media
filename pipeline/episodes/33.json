@@ -1,0 +1,48 @@
+{
+ "id": 33,
+ "tag": "APERITIVO",
+ "theme": "blue",
+ "sentences": [
+  [
+   "Un aperitivo a settimana ti costa 624 € all'anno.",
+   "Un aperitivo a settimana ti costa seicentoventiquattro euro all'anno."
+  ],
+  "Sembra poco, finché non fai il conto.",
+  [
+   "Ipotizziamo 12 € per un aperitivo, uno a settimana.",
+   "Ipotizziamo dodici euro per un aperitivo, uno a settimana."
+  ],
+  [
+   "In un mese sono circa 52 €.",
+   "In un mese sono circa cinquantadue euro."
+  ],
+  [
+   "In un anno, 52 settimane per 12 €: 624 €.",
+   "In un anno, cinquantadue settimane per dodici euro: seicentoventiquattro euro."
+  ],
+  "Non devi smettere di uscire con gli amici.",
+  "La sfida è semplice: un aperitivo ogni due settimane, non ogni settimana.",
+  [
+   "Spendi la metà: 312 € in un anno, e altri 312 € restano a te.",
+   "Spendi la metà: trecentododici euro in un anno, e altri trecentododici euro restano a te."
+  ],
+  "Il trucco: quando salti un aperitivo, sposta subito quei soldi sul conto risparmio.",
+  "Se esci con gli amici, proponi di alternare: una volta al bar, una volta a casa di qualcuno.",
+  "Quanti aperitivi fai a settimana? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Un aperitivo a settimana: 624 euro all'anno",
+ "post": "Un aperitivo a settimana: 12 € x 52 = 624 € all'anno (esempio ipotetico). Sfida: uno ogni due settimane = 312 € in più. Quanti ne fai tu? Scrivilo 👇 #aperitivo #sfida #risparmiare #soldi #finanzapersonale #mentalitàfinanziaria",
+ "scenes": [
+  ["question", {"lines": ["1 APERITIVO A SETT.", "COSTA 624 € L'ANNO"]}],
+  ["words", {"icon": "question", "lines": ["SEMBRA POCO...", "FAI IL CONTO"]}],
+  ["bignum", {"from": 0, "to": 12, "suf": " €", "label": "UN APERITIVO", "sub": "uno a settimana, ipotetico", "icon": "star"}],
+  ["split", {"l": {"icon": "calendar", "title": "1 A SETTIMANA", "value": "x 12 €", "sub": "ipotetico", "good": false}, "r": {"icon": "coin", "title": "AL MESE", "value": "~52 €", "sub": "circa", "good": false}, "foot": "IL CONTO"}],
+  ["bignum", {"from": 0, "to": 624, "suf": " €", "label": "IN UN ANNO", "sub": "52 settimane x 12 €, ipotetico", "icon": "piggy"}],
+  ["words", {"icon": "heart", "lines": ["NON DEVI SMETTERE", "DI USCIRE"]}],
+  ["list", {"title": "LA SFIDA", "items": [["check", "1 ogni 2 settimane"], ["cross", "Non uno a settimana"]]}],
+  ["bars", {"items": [["Oggi", 624, 0], ["Con la sfida", 312, 2]], "suf": " €", "title": "COSTO ALL'ANNO", "sub": "risparmi 312 €, ipotetico", "max": 700}],
+  ["hero", {"icon": "piggy", "coins": true, "lines": ["SALTI L'APERITIVO,", "SPOSTI I SOLDI"]}],
+  ["icons", {"items": [["bag", "Al bar"], ["house", "A casa di uno"]], "title": "ALTERNA", "sub": "una volta per uno"}],
+  ["cta", {"title": "Quanti aperitivi?", "sub": "Scrivilo e salva il video"}]
+ ]
+}
