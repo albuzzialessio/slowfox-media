@@ -1,0 +1,48 @@
+{
+ "id": 34,
+ "tag": "SCEGLI A O B",
+ "theme": "purple",
+ "sentences": [
+  [
+   "Scegli: 1.000 € subito, o 100 € al mese per un anno?",
+   "Scegli: mille euro subito, o cento euro al mese per un anno?"
+  ],
+  "Pensaci un attimo prima di rispondere.",
+  [
+   "Opzione A: 1.000 € oggi, tutti insieme.",
+   "Opzione A: mille euro oggi, tutti insieme."
+  ],
+  [
+   "Opzione B: 100 € al mese per 12 mesi.",
+   "Opzione B: cento euro al mese per dodici mesi."
+  ],
+  [
+   "Facciamo il conto: 100 € per 12 mesi fa 1.200 €.",
+   "Facciamo il conto: cento euro per dodici mesi fa milleduecento euro."
+  ],
+  [
+   "Aspettare ti dà 200 € in più: il 20% in più.",
+   "Aspettare ti dà duecento euro in più: il venti per cento in più."
+  ],
+  "Eppure tanti scelgono subito, perché avere tutto adesso è più forte.",
+  "Si chiama gratificazione immediata, e spesso ti costa soldi.",
+  "Prima di comprare qualcosa, chiediti: cosa mi costa non aspettare?",
+  "Vale per le scelte non urgenti: se ti servono davvero subito, è un altro discorso.",
+  "Tu scegli A o B? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "1.000 euro subito o 100 euro al mese per 12 mesi?",
+ "post": "1.000 € subito o 100 € al mese per 12 mesi? Aspettare = 1.200 € (+200 €, esempio ipotetico). A o B? Scrivilo 👇 #scegli #quiz #soldi #risparmiare #finanzapersonale #mentalitàfinanziaria",
+ "scenes": [
+  ["question", {"lines": ["1.000 € SUBITO", "O 100 € x 12 MESI?"]}],
+  ["words", {"icon": "clock", "lines": ["PENSACI", "UN ATTIMO"]}],
+  ["bignum", {"from": 0, "to": 1000, "suf": " €", "label": "OPZIONE A", "sub": "tutti oggi, ipotetico", "icon": "wallet"}],
+  ["split", {"l": {"icon": "calendar", "title": "OPZIONE B", "value": "100 €", "sub": "al mese", "good": false}, "r": {"icon": "clock", "title": "PER", "value": "12 MESI", "sub": "un anno", "good": false}, "foot": "ESEMPIO IPOTETICO"}],
+  ["bignum", {"from": 0, "to": 1200, "suf": " €", "label": "OPZIONE B", "sub": "100 € x 12 mesi", "icon": "piggy"}],
+  ["bars", {"items": [["A: subito", 1000, 0], ["B: aspetti", 1200, 2]], "suf": " €", "title": "QUANTO RICEVI", "sub": "+200 € = +20%", "max": 1400}],
+  ["words", {"icon": "bag", "lines": ["MA TANTI", "SCELGONO SUBITO"]}],
+  ["list", {"title": "GRATIFICAZIONE IMMEDIATA", "items": [["cross", "Tutto e subito"], ["check", "Aspetti: ricevi di più"]]}],
+  ["hero", {"icon": "clock", "coins": true, "lines": ["COSA MI COSTA", "NON ASPETTARE?"]}],
+  ["icons", {"items": [["clock", "Non urgente"], ["warn", "Urgente"]], "title": "VALE PER", "sub": "le scelte non urgenti"}],
+  ["cta", {"title": "A o B?", "sub": "Scrivilo e salva il video"}]
+ ]
+}
