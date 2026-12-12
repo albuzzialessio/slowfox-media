@@ -1,0 +1,177 @@
+{
+ "id": 35,
+ "tag": "TELEFONO",
+ "theme": "green",
+ "sentences": [
+  [
+   "Cambiare telefono ogni due anni ti costa 900 € in più.",
+   "Cambiare telefono ogni due anni ti costa novecento euro in più."
+  ],
+  "Sembra normale, ma facciamo il conto.",
+  [
+   "Ipotizziamo un telefono da 900 €.",
+   "Ipotizziamo un telefono da novecento euro."
+  ],
+  [
+   "Se lo cambi ogni due anni, in sei anni ne compri tre: 2.700 €.",
+   "Se lo cambi ogni due anni, in sei anni ne compri tre: duemilasettecento euro."
+  ],
+  [
+   "Se lo cambi ogni tre anni, ne compri due: 1.800 €.",
+   "Se lo cambi ogni tre anni, ne compri due: milleottocento euro."
+  ],
+  [
+   "La differenza è 900 €, solo per un anno di attesa in più.",
+   "La differenza è novecento euro, solo per un anno di attesa in più."
+  ],
+  "Non devi rinunciare alla tecnologia.",
+  "La sfida: prima di cambiare telefono, aspetta un anno.",
+  "Se funziona ancora bene, il nuovo è un desiderio, non un bisogno.",
+  [
+   "Metti da parte 25 € al mese: in tre anni sono 900 €, e il prossimo telefono lo paghi senza rate.",
+   "Metti da parte venticinque euro al mese: in tre anni sono novecento euro, e il prossimo telefono lo paghi senza rate."
+  ],
+  "Ogni quanto cambi telefono, due anni o tre? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Cambiare telefono ogni 2 anni: 900 euro in più",
+ "post": "Telefono da 900 €: ogni 2 anni in 6 anni spendi 2.700 €, ogni 3 anni 1.800 € = 900 € in più (esempio ipotetico). Ogni quanto lo cambi? Scrivilo 👇 #smartphone #sfida #risparmiare #soldi #finanzapersonale #mentalitàfinanziaria",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "CAMBI TELEFONO",
+     "OGNI 2 ANNI?"
+    ]
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "question",
+    "lines": [
+     "SEMBRA NORMALE...",
+     "FAI IL CONTO"
+    ]
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 900,
+    "suf": " €",
+    "label": "UN TELEFONO",
+    "sub": "prezzo ipotetico",
+    "icon": "bag"
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "calendar",
+     "title": "OGNI 2 ANNI",
+     "value": "2.700 €",
+     "sub": "3 telefoni in 6 anni",
+     "good": false
+    },
+    "r": {
+     "icon": "clock",
+     "title": "IN 6 ANNI",
+     "value": "x 3",
+     "sub": "ipotetico",
+     "good": false
+    },
+    "foot": "IL CONTO"
+   }
+  ],
+  [
+   "bars",
+   {
+    "items": [
+     [
+      "Ogni 2 anni",
+      2700,
+      0
+     ],
+     [
+      "Ogni 3 anni",
+      1800,
+      2
+     ]
+    ],
+    "suf": " €",
+    "title": "COSTO IN 6 ANNI",
+    "sub": "2 telefoni = 1.800 €",
+    "max": 3000
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 900,
+    "suf": " €",
+    "label": "LA DIFFERENZA",
+    "sub": "un solo anno di attesa",
+    "icon": "piggy"
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "heart",
+    "lines": [
+     "NON RINUNCI",
+     "ALLA TECNOLOGIA"
+    ]
+   }
+  ],
+  [
+   "list",
+   {
+    "title": "LA SFIDA",
+    "items": [
+     [
+      "check",
+      "Aspetta 1 anno"
+     ],
+     [
+      "cross",
+      "Non cambiare subito"
+     ]
+    ]
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "info",
+    "coins": false,
+    "lines": [
+     "NUOVO = DESIDERIO,",
+     "NON BISOGNO"
+    ]
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 25,
+    "suf": " €",
+    "label": "AL MESE",
+    "sub": "36 mesi = 900 €, senza rate",
+    "icon": "wallet"
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "2 o 3 anni?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}
