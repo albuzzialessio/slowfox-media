@@ -1,0 +1,177 @@
+{
+ "id": 36,
+ "tag": "PALESTRA",
+ "theme": "red",
+ "sentences": [
+  [
+   "La palestra che non usi ti costa 480 € all'anno.",
+   "La palestra che non usi ti costa quattrocentoottanta euro all'anno."
+  ],
+  "Sembra poco, ma facciamo il conto.",
+  [
+   "Ipotizziamo un abbonamento da 40 € al mese.",
+   "Ipotizziamo un abbonamento da quaranta euro al mese."
+  ],
+  [
+   "In un anno sono 480 €.",
+   "In un anno sono quattrocentoottanta euro."
+  ],
+  [
+   "Se vai due volte al mese, ogni allenamento ti costa 20 €.",
+   "Se vai due volte al mese, ogni allenamento ti costa venti euro."
+  ],
+  [
+   "Se vai due volte a settimana, ti costa circa 5 €.",
+   "Se vai due volte a settimana, ti costa circa cinque euro."
+  ],
+  "Non è la palestra a essere cara, è non andarci.",
+  "La sfida: per un mese segna ogni volta che ti alleni.",
+  "Se vai meno di quattro volte al mese, cambia formula o disdici.",
+  [
+   "Ogni mese che non la usi, sono 40 € buttati.",
+   "Ogni mese che non la usi, sono quaranta euro buttati."
+  ],
+  "Quante volte vai in palestra al mese? Scrivilo nei commenti e salva il video."
+ ],
+ "caption": "Palestra che non usi: 480 euro all'anno",
+ "post": "Palestra da 40 €/mese = 480 €/anno: se vai 2 volte al mese ogni allenamento ti costa 20 € (esempio ipotetico). Quante volte vai? 👇 #palestra #sfida #risparmiare #soldi #finanzapersonale #mentalitàfinanziaria",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "PALESTRA CHE",
+     "NON USI?"
+    ]
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "question",
+    "lines": [
+     "SEMBRA POCO...",
+     "FAI IL CONTO"
+    ]
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 40,
+    "suf": " €",
+    "label": "ABBONAMENTO",
+    "sub": "al mese, ipotetico",
+    "icon": "wallet"
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "calendar",
+     "title": "12 MESI",
+     "value": "x 40 €",
+     "sub": "ipotetico",
+     "good": false
+    },
+    "r": {
+     "icon": "coin",
+     "title": "IN UN ANNO",
+     "value": "480 €",
+     "sub": "12 x 40 €",
+     "good": false
+    },
+    "foot": "IL CONTO"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 20,
+    "suf": " €",
+    "label": "A ALLENAMENTO",
+    "sub": "2 volte al mese, ipotetico",
+    "icon": "clock"
+   }
+  ],
+  [
+   "bars",
+   {
+    "items": [
+     [
+      "2 volte al mese",
+      20,
+      0
+     ],
+     [
+      "2 volte a settimana",
+      5,
+      2
+     ]
+    ],
+    "suf": " €",
+    "title": "COSTO A ALLENAMENTO",
+    "sub": "480 € diviso le volte, circa",
+    "max": 25
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "info",
+    "lines": [
+     "NON È CARA,",
+     "È NON ANDARCI"
+    ]
+   }
+  ],
+  [
+   "list",
+   {
+    "title": "LA SFIDA",
+    "items": [
+     [
+      "check",
+      "Segna ogni allenamento"
+     ],
+     [
+      "check",
+      "Fallo per 1 mese"
+     ]
+    ]
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "warn",
+    "coins": false,
+    "lines": [
+     "MENO DI 4 VOLTE?",
+     "CAMBIA FORMULA"
+    ]
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 40,
+    "suf": " €",
+    "label": "OGNI MESE",
+    "sub": "se non la usi, ipotetico",
+    "icon": "bag"
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "Quante volte?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}
