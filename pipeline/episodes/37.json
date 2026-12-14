@@ -1,0 +1,48 @@
+{
+ "id": 37,
+ "tag": "PROPOSITO 2027",
+ "theme": "gold",
+ "sentences": [
+  [
+   "Fai una cosa prima del 2027 e puoi avere 600 € da parte.",
+   "Fai una cosa prima del duemilaventisette e puoi avere seicento euro da parte."
+  ],
+  "Non serve un proposito enorme.",
+  "Serve un bonifico automatico il giorno dello stipendio.",
+  [
+   "Metti da parte 25 € al mese: in un anno sono 300 €.",
+   "Metti da parte venticinque euro al mese: in un anno sono trecento euro."
+  ],
+  [
+   "Con 50 € al mese diventano 600 €.",
+   "Con cinquanta euro al mese diventano seicento euro."
+  ],
+  [
+   "Con 100 € al mese sono 1.200 €.",
+   "Con cento euro al mese sono milleduecento euro."
+  ],
+  "Il conto è semplice, senza interessi: è solo un esempio ipotetico.",
+  "Il trucco è che non devi ricordartelo.",
+  "Quello che resta sul conto è molto più facile da spendere.",
+  "Scegli una cifra che non ti pesa e imposta il bonifico ricorrente oggi.",
+  [
+   "Tu quale scegli: 25, 50 o 100 €? Scrivilo nei commenti e salva il video.",
+   "Tu quale scegli: venticinque, cinquanta o cento euro? Scrivilo nei commenti e salva il video."
+  ]
+ ],
+ "caption": "Proposito 2027: bonifico automatico",
+ "post": "Bonifico automatico: 25 € al mese = 300 €, 50 € = 600 €, 100 € = 1.200 € in un anno (esempio ipotetico, senza interessi). Quale scegli? Scrivilo 👇 #propositi2027 #bonificoautomatico #risparmiare #soldi #finanzapersonale #mentalitàfinanziaria",
+ "scenes": [
+  ["question", {"lines": ["UNA COSA SOLA", "PRIMA DEL 2027"]}],
+  ["words", {"icon": "star", "lines": ["NIENTE PROPOSITI", "ENORMI"]}],
+  ["hero", {"icon": "calendar", "coins": false, "lines": ["BONIFICO AUTOMATICO", "A STIPENDIO"]}],
+  ["bignum", {"from": 0, "to": 300, "suf": " €", "label": "25 € AL MESE", "sub": "in 12 mesi", "icon": "piggy"}],
+  ["split", {"l": {"icon": "piggy", "title": "25 € AL MESE", "value": "300 €", "sub": "in 12 mesi", "good": true}, "r": {"icon": "wallet", "title": "50 € AL MESE", "value": "600 €", "sub": "in 12 mesi", "good": true}, "foot": "IL CONTO"}],
+  ["bars", {"items": [["25 € al mese", 300, 0], ["50 € al mese", 600, 2], ["100 € al mese", 1200, 1]], "suf": " €", "title": "IN 12 MESI", "sub": "senza interessi", "max": 1200}],
+  ["words", {"icon": "info", "lines": ["SENZA INTERESSI", "ESEMPIO IPOTETICO"]}],
+  ["hero", {"icon": "check", "coins": false, "lines": ["NON DEVI", "RICORDARTELO"]}],
+  ["icons", {"items": [["wallet", "SUL CONTO"], ["cart", "SI SPENDE"]], "title": "IL PROBLEMA", "sub": "ciò che resta è facile da spendere"}],
+  ["list", {"title": "OGGI", "items": [["check", "Scegli la cifra"], ["check", "Imposta il bonifico"]]}],
+  ["cta", {"title": "25, 50 o 100?", "sub": "Scrivilo e salva il video"}]
+ ]
+}
