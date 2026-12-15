@@ -1,0 +1,54 @@
+{
+ "id": 38,
+ "tag": "COSTO AUTO",
+ "theme": "red",
+ "sentences": [
+  [
+   "La tua auto ti costa 300 € al mese.",
+   "La tua auto ti costa trecento euro al mese."
+  ],
+  "E non è solo la benzina.",
+  "Sono tanti piccoli costi che non guardi mai insieme.",
+  [
+   "Esempio ipotetico: 700 € di assicurazione e 200 € di bollo.",
+   "Esempio ipotetico: settecento euro di assicurazione e duecento euro di bollo."
+  ],
+  [
+   "Poi 600 € di manutenzione e 600 € tra parcheggi e pedaggi.",
+   "Poi seicento euro di manutenzione e seicento euro tra parcheggi e pedaggi."
+  ],
+  [
+   "Più 1.500 € di carburante: in tutto sono 3.600 € all'anno.",
+   "Più millecinquecento euro di carburante: in tutto sono tremilaseicento euro all'anno."
+  ],
+  "Il carburante è il costo che puoi tagliare subito.",
+  [
+   "Se usi l'auto cinque giorni a settimana e ne lasci a casa uno, risparmi il 20% di carburante: 300 €.",
+   "Se usi l'auto cinque giorni a settimana e ne lasci a casa uno, risparmi il venti per cento di carburante: trecento euro."
+  ],
+  [
+   "Due giorni sono 600 €, tre giorni 900 €.",
+   "Due giorni sono seicento euro, tre giorni novecento euro."
+  ],
+  "A piedi, in bici o con i mezzi, solo sui tragitti brevi.",
+  [
+   "Tu quanti giorni scegli: 1, 2 o 3? Scrivilo nei commenti e salva il video.",
+   "Tu quanti giorni scegli: uno, due o tre? Scrivilo nei commenti e salva il video."
+  ]
+ ],
+ "caption": "Quanto ti costa l'auto",
+ "post": "La tua auto costa 300 € al mese: 3.600 € all'anno (esempio ipotetico). Un giorno a settimana a piedi = 300 € di carburante in meno. 1, 2 o 3 giorni? Scrivilo 👇 #auto #costiauto #sfida #risparmiare #soldi #mentalitàfinanziaria",
+ "scenes": [
+  ["bignum", {"from": 0, "to": 300, "suf": " €", "label": "LA TUA AUTO AL MESE", "sub": "esempio ipotetico", "icon": "car"}],
+  ["question", {"lines": ["NON SOLO", "LA BENZINA"]}],
+  ["words", {"icon": "wallet", "lines": ["TANTI PICCOLI", "COSTI INSIEME"]}],
+  ["split", {"l": {"icon": "shield", "title": "ASSICURAZIONE", "value": "700 €", "sub": "all'anno", "good": false}, "r": {"icon": "info", "title": "BOLLO", "value": "200 €", "sub": "all'anno", "good": false}, "foot": "ESEMPIO IPOTETICO"}],
+  ["list", {"title": "E POI", "items": [["cross", "Manutenzione 600 €"], ["cross", "Parcheggi e pedaggi 600 €"]]}],
+  ["bars", {"items": [["Carburante", 1500, 0], ["Assicurazione", 700, 2], ["Manutenzione", 600, 1], ["Parcheggi", 600, 0]], "suf": " €", "title": "3.600 € ALL'ANNO", "sub": "bollo 200 € incluso nel totale", "max": 1500}],
+  ["hero", {"icon": "car", "coins": false, "lines": ["IL CARBURANTE", "SI TAGLIA SUBITO"]}],
+  ["bignum", {"from": 0, "to": 300, "suf": " €", "label": "1 GIORNO SENZA AUTO", "sub": "20% di carburante in meno", "icon": "piggy"}],
+  ["bars", {"items": [["1 giorno", 300, 0], ["2 giorni", 600, 2], ["3 giorni", 900, 1]], "suf": " €", "title": "RISPARMIO ALL'ANNO", "sub": "solo carburante", "max": 900}],
+  ["words", {"icon": "check", "lines": ["A PIEDI, IN BICI", "O CON I MEZZI"]}],
+  ["cta", {"title": "1, 2 o 3 giorni?", "sub": "Scrivilo e salva il video"}]
+ ]
+}
