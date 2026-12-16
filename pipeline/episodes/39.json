@@ -1,0 +1,48 @@
+{
+ "id": 39,
+ "tag": "3 FRASI",
+ "theme": "purple",
+ "sentences": [
+  [
+   "3 frasi che ti fanno perdere soldi senza accorgertene.",
+   "Tre frasi che ti fanno perdere soldi senza accorgertene."
+  ],
+  "La prima: è solo un caffè.",
+  [
+   "Un caffè da 1,50 € ogni giorno sono circa 548 € all'anno.",
+   "Un caffè da un euro e cinquanta ogni giorno sono circa cinquecentoquarantotto euro all'anno."
+  ],
+  "La seconda: me lo merito.",
+  [
+   "Un premio da 20 € a settimana sono 1.040 € all'anno.",
+   "Un premio da venti euro a settimana sono millequaranta euro all'anno."
+  ],
+  "Premiarti va bene, ma con un budget deciso prima.",
+  "La terza: ci penso dal mese prossimo.",
+  [
+   "Se rimandi di 6 mesi un risparmio da 100 € al mese, nell'anno metti da parte 600 € invece di 1.200 €.",
+   "Se rimandi di sei mesi un risparmio da cento euro al mese, nell'anno metti da parte seicento euro invece di milleduecento euro."
+  ],
+  "Ogni frase sembra piccola, ma ripetuta ogni giorno pesa.",
+  "Prima di dirla, fermati, calcola la cifra e poi decidi.",
+  [
+   "Quale dici di più: 1, 2 o 3? Scrivilo nei commenti e salva il video.",
+   "Quale dici di più: uno, due o tre? Scrivilo nei commenti e salva il video."
+  ]
+ ],
+ "caption": "3 frasi che costano caro",
+ "post": "3 frasi che ti costano: 'è solo un caffè' = 548 € l'anno, 'me lo merito' = 1.040 € (esempio ipotetico). Quale dici tu, 1, 2 o 3? Scrivilo 👇 #soldi #abitudini #risparmiare #finanzapersonale #mentalitàfinanziaria",
+ "scenes": [
+  ["question", {"lines": ["3 FRASI CHE", "COSTANO CARO"]}],
+  ["words", {"icon": "coin", "lines": ["1. È SOLO", "UN CAFFÈ"]}],
+  ["bignum", {"from": 0, "to": 548, "suf": " €", "label": "1,50 € AL GIORNO", "sub": "in un anno, ipotetico", "icon": "coin"}],
+  ["words", {"icon": "star", "lines": ["2. ME LO", "MERITO"]}],
+  ["bignum", {"from": 0, "to": 1040, "suf": " €", "label": "20 € A SETTIMANA", "sub": "52 settimane, ipotetico", "icon": "bag"}],
+  ["list", {"title": "PREMIATI COSÌ", "items": [["check", "Cifra decisa prima"], ["check", "Budget fisso al mese"]]}],
+  ["words", {"icon": "calendar", "lines": ["3. CI PENSO DAL", "MESE PROSSIMO"]}],
+  ["bars", {"items": [["Parti oggi", 1200, 2], ["Dopo 6 mesi", 600, 0]], "suf": " €", "title": "RISPARMIO IN UN ANNO", "sub": "100 € al mese, ipotetico", "max": 1200}],
+  ["hero", {"icon": "clock", "coins": false, "lines": ["OGNI GIORNO", "PESA DI PIÙ"]}],
+  ["icons", {"items": [["question", "FERMATI"], ["coin", "CALCOLA"], ["check", "DECIDI"]], "title": "PRIMA DI DIRLA", "sub": "tre secondi bastano"}],
+  ["cta", {"title": "Quale dici: 1, 2 o 3?", "sub": "Scrivilo e salva il video"}]
+ ]
+}
