@@ -1,0 +1,45 @@
+{
+ "id": 40,
+ "tag": "SPESE ANNUALI",
+ "theme": "blue",
+ "sentences": [
+  "Le spese a sorpresa non esistono: tornano ogni anno.",
+  "Assicurazione, bollo, regali, dentista: sai già che arrivano.",
+  [
+   "Esempio ipotetico: 1.200 € di spese annuali.",
+   "Esempio ipotetico: milleduecento euro di spese annuali."
+  ],
+  "Se arrivano tutte insieme, ti rovinano il mese.",
+  "Il trucco è semplice: dividi la cifra per dodici.",
+  [
+   "1.200 € diviso 12 fa 100 € al mese.",
+   "Milleduecento euro diviso dodici fa cento euro al mese."
+  ],
+  "Tieni questi soldi in un conto o in un salvadanaio solo per le spese annuali.",
+  "Ogni mese, il giorno dello stipendio, parte un bonifico automatico.",
+  "Quando arriva la scadenza, i soldi sono già lì.",
+  [
+   "Con 600 € l'anno servono 50 € al mese, con 2.400 € servono 200 €.",
+   "Con seicento euro l'anno servono cinquanta euro al mese, con duemilaquattrocento euro servono duecento euro."
+  ],
+  [
+   "Le tue spese annuali sono 600, 1.200 o 2.400 €? Scrivilo e salva il video.",
+   "Le tue spese annuali sono seicento, milleduecento o duemilaquattrocento euro? Scrivilo nei commenti e salva il video."
+  ]
+ ],
+ "caption": "Spese annuali: dividi per dodici",
+ "post": "Spese a sorpresa? Tornano ogni anno: 1.200 € ÷ 12 = 100 € al mese (esempio ipotetico). Le tue: 600, 1.200 o 2.400? Scrivilo 👇 #speseannuali #risparmiare #soldi #finanzapersonale #mentalitàfinanziaria",
+ "scenes": [
+  ["question", {"lines": ["SPESE A SORPRESA?", "NON ESISTONO"]}],
+  ["icons", {"items": [["shield", "ASSICURAZIONE"], ["info", "BOLLO"], ["heart", "REGALI"], ["medical", "DENTISTA"]], "title": "TORNANO OGNI ANNO", "sub": "lo sai già"}],
+  ["bignum", {"from": 0, "to": 1200, "suf": " €", "label": "SPESE ANNUALI", "sub": "esempio ipotetico", "icon": "calendar"}],
+  ["hero", {"icon": "wallet", "coins": false, "lines": ["TUTTE INSIEME", "TI ROVINANO IL MESE"]}],
+  ["words", {"icon": "calendar", "lines": ["DIVIDI", "PER 12"]}],
+  ["split", {"l": {"icon": "calendar", "title": "ANNO", "value": "1.200 €", "sub": "spese annuali", "good": false}, "r": {"icon": "piggy", "title": "MESE", "value": "100 €", "sub": "da mettere via", "good": true}, "foot": "1.200 ÷ 12 = 100"}],
+  ["words", {"icon": "piggy", "lines": ["UN CONTO SOLO", "PER QUESTE SPESE"]}],
+  ["list", {"title": "OGNI MESE", "items": [["check", "Bonifico automatico"], ["check", "Il giorno dello stipendio"]]}],
+  ["hero", {"icon": "shield", "coins": true, "lines": ["QUANDO ARRIVANO", "I SOLDI CI SONO"]}],
+  ["bars", {"items": [["600 € l'anno", 50, 2], ["1.200 € l'anno", 100, 0], ["2.400 € l'anno", 200, 1]], "suf": " €", "title": "DA METTERE VIA AL MESE", "sub": "esempio ipotetico", "max": 200}],
+  ["cta", {"title": "600, 1.200 o 2.400?", "sub": "Scrivilo e salva il video"}]
+ ]
+}
