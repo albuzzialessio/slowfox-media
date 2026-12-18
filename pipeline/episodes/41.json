@@ -1,0 +1,51 @@
+{
+ "id": 41,
+ "tag": "WEEKEND",
+ "theme": "gold",
+ "sentences": [
+  [
+   "Il tuo weekend ti costa 3.120 € all'anno.",
+   "Il tuo weekend ti costa tremilacentoventi euro all'anno."
+  ],
+  "Cena, giro con gli amici, un'uscita, qualcosa da comprare.",
+  [
+   "Esempio ipotetico: 60 € a weekend.",
+   "Esempio ipotetico: sessanta euro a weekend."
+  ],
+  [
+   "60 € per 52 weekend fa 3.120 € all'anno.",
+   "Sessanta euro per cinquantadue weekend fa tremilacentoventi euro all'anno."
+  ],
+  "Non devi smettere di uscire.",
+  "Devi solo mettere un tetto prima di uscire.",
+  [
+   "Con 40 € a weekend spendi 2.080 € all'anno.",
+   "Con quaranta euro a weekend spendi duemilaottanta euro all'anno."
+  ],
+  [
+   "Sono 1.040 € in più sul tuo conto.",
+   "Sono millequaranta euro in più sul tuo conto."
+  ],
+  "Metti il tetto nell'app della banca, o ritira solo i contanti decisi.",
+  "Un weekend al mese, poi, fallo quasi a costo zero: passeggiata, casa, cena da amici.",
+  [
+   "Quanto spendi nel tuo weekend: 20, 40 o 60 €? Scrivilo e salva il video.",
+   "Quanto spendi nel tuo weekend: venti, quaranta o sessanta euro? Scrivilo nei commenti e salva il video."
+  ]
+ ],
+ "caption": "Il weekend costa 3.120 euro l'anno",
+ "post": "Il weekend ti costa 3.120 € all'anno: 60 € x 52 (esempio ipotetico). Con un tetto di 40 € ne risparmi 1.040. Il tuo: 20, 40 o 60? Scrivilo 👇 #weekend #risparmiare #soldi #finanzapersonale #mentalitàfinanziaria",
+ "scenes": [
+  ["question", {"lines": ["IL WEEKEND TI COSTA", "3.120 € L'ANNO?"]}],
+  ["icons", {"items": [["star", "CENA"], ["chat", "AMICI"], ["gamepad", "USCITE"], ["bag", "ACQUISTI"]], "title": "OGNI WEEKEND", "sub": "senza accorgertene"}],
+  ["bignum", {"from": 0, "to": 60, "suf": " €", "label": "A WEEKEND", "sub": "esempio ipotetico", "icon": "wallet"}],
+  ["split", {"l": {"icon": "calendar", "title": "52 WEEKEND", "value": "60 €", "sub": "ognuno", "good": false}, "r": {"icon": "wallet", "title": "ALL'ANNO", "value": "3.120 €", "sub": "spesa totale", "good": false}, "foot": "60 x 52 = 3.120"}],
+  ["words", {"icon": "heart", "lines": ["NON SMETTERE", "DI USCIRE"]}],
+  ["hero", {"icon": "shield", "coins": false, "lines": ["METTI UN TETTO", "PRIMA DI USCIRE"]}],
+  ["bars", {"items": [["60 € a weekend", 3120, 0], ["40 € a weekend", 2080, 2]], "suf": " €", "title": "SPESA ALL'ANNO", "sub": "esempio ipotetico", "max": 3120}],
+  ["bignum", {"from": 0, "to": 1040, "suf": " €", "label": "IN PIÙ SUL CONTO", "sub": "in un anno", "icon": "piggy"}],
+  ["list", {"title": "COME FARE", "items": [["check", "Tetto nell'app o contanti"], ["check", "Esci con la cifra decisa"]]}],
+  ["hero", {"icon": "house", "coins": true, "lines": ["UN WEEKEND AL MESE", "QUASI A COSTO ZERO"]}],
+  ["cta", {"title": "20, 40 o 60 €?", "sub": "Scrivilo e salva il video"}]
+ ]
+}
