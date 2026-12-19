@@ -1,0 +1,51 @@
+{
+ "id": 42,
+ "tag": "CAPODANNO",
+ "theme": "green",
+ "sentences": [
+  [
+   "Capodanno può costarti 200 € in una sola notte.",
+   "Capodanno può costarti duecento euro in una sola notte."
+  ],
+  "Cena o veglione, vestito nuovo, drink e taxi.",
+  [
+   "Esempio ipotetico: 80 € di cena, 50 € di vestito, 30 € di drink e 40 € di taxi.",
+   "Esempio ipotetico: ottanta euro di cena, cinquanta di vestito, trenta di drink e quaranta di taxi."
+  ],
+  [
+   "Fanno 200 € per una sera.",
+   "Fanno duecento euro per una sera."
+  ],
+  "Non devi rinunciare alla festa.",
+  "Devi solo decidere il budget prima del brindisi.",
+  [
+   "Con un tetto di 100 € ne risparmi 100.",
+   "Con un tetto di cento euro ne risparmi cento."
+  ],
+  "Come? Cena a casa con gli amici, un vestito che hai già, un taxi diviso in gruppo.",
+  [
+   "E quei 100 € mettili da parte il primo gennaio: è il primo passo del 2027.",
+   "E quei cento euro mettili da parte il primo gennaio: è il primo passo del duemilaventisette."
+  ],
+  "La cifra che decidi prima è quella che rispetti dopo.",
+  [
+   "Quanto spendi a Capodanno: 100, 200 o 300 €? Scrivilo e salva il video.",
+   "Quanto spendi a Capodanno: cento, duecento o trecento euro? Scrivilo nei commenti e salva il video."
+  ]
+ ],
+ "caption": "Capodanno ti costa 200 euro in una notte",
+ "post": "Capodanno può costarti 200 € in una sera (esempio ipotetico). Con un tetto di 100 € ne risparmi 100. Il tuo budget: 100, 200 o 300? Scrivilo 👇 #capodanno #risparmiare #soldi #finanzapersonale #mentalitàfinanziaria",
+ "scenes": [
+  ["question", {"lines": ["CAPODANNO TI COSTA", "200 € IN UNA NOTTE?"]}],
+  ["icons", {"items": [["star", "CENA"], ["bag", "VESTITO"], ["bolt", "DRINK"], ["car", "TAXI"]], "title": "UNA SOLA SERA", "sub": "i costi si sommano"}],
+  ["donut", {"parts": [["Cena", 40, 0], ["Vestito", 25, 1], ["Drink", 15, 2], ["Taxi", 20, 3]], "hl": 0, "center": "200 €", "csub": "ipotetico"}],
+  ["bignum", {"from": 0, "to": 200, "suf": " €", "label": "UNA SOLA SERA", "sub": "esempio ipotetico", "icon": "wallet"}],
+  ["words", {"icon": "heart", "lines": ["NON RINUNCIARE", "ALLA FESTA"]}],
+  ["hero", {"icon": "clock", "coins": false, "lines": ["DECIDI IL BUDGET", "PRIMA DEL BRINDISI"]}],
+  ["bars", {"items": [["Senza tetto", 200, 0], ["Tetto 100 €", 100, 2]], "suf": " €", "title": "SPESA DELLA NOTTE", "sub": "esempio ipotetico", "max": 200}],
+  ["list", {"title": "COME FARE", "items": [["check", "Cena a casa con amici"], ["check", "Vestito che hai già"], ["check", "Taxi diviso in gruppo"]]}],
+  ["bignum", {"from": 0, "to": 100, "suf": " €", "label": "DA METTERE VIA", "sub": "il primo gennaio", "icon": "piggy"}],
+  ["hero", {"icon": "shield", "coins": false, "lines": ["DECIDI PRIMA,", "RISPETTI DOPO"]}],
+  ["cta", {"title": "100, 200 o 300 €?", "sub": "Scrivilo e salva il video"}]
+ ]
+}
