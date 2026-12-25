@@ -93,3 +93,5 @@
 - Nessun dato sufficiente ancora. Primi test: orari 18:00-18:30 (picco generale Metricool), poi 12:00 e 10:00 a rotazione.
 - Nota storica: la prima versione (voce Leo, 14/11 17:58) ha fatto 56 views/4 like/1 commento in ~1 ora ed è stata sostituita con la versione Giancarlo.
 - Tecnico: dopo l'orario programmato Metricool resta in PUBLISHING per 5-8 minuti prima che TikTok renda il video visibile (ep2: programmato 18:10, PUBLISHED alle ~18:17). Non è un errore.
+
+- 25/12 (run, blocco Metricool 7° giorno): getScheduledPosts: ep41 (id 476053681) ed ep42 Capodanno in ERROR 'You have reached your Metricool account limit.'; retry ep42 alle 17:41 (post id 485719761) PENDING poi ERROR alle 17:43. Nessun nuovo episodio prodotto (RUNBOOK §7, risparmio crediti Speko). Analytics 5-25/12 invariate: ep40 690 (18/12 serale), ep36 693, ep35 760, ep34 770; ep37 164, ep38 217, ep39 238 (calo isolato di 3 video, non legato a formato/slot). Alla ripresa: ep42 Capodanno valido solo fino al 31/12; poi temi di gennaio (reset mensile Metricool 1/1 o upgrade piano).
