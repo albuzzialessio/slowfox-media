@@ -116,3 +116,5 @@ Verifica nei run successivi: se i video tornano ~700 views, la frequenza era la 
 
 ## 7. Blocco Metricool 'account limit' (dal 19/12/2026)
 Se `getScheduledPosts` mostra un post TikTok con status ERROR e detailedStatus 'You have reached your Metricool account limit.', Metricool non pubblica piu' (dicembre: 20 post pubblicati, probabile limite mensile del piano). Non produrre nuovi episodi (spreco di crediti Speko): verifica solo se un retry (updateScheduledPost del post in errore a +7 min) riesce, aggiorna learnings/state e avvisa Alessio con PushNotification (una volta; ripeti solo se cambia qualcosa). Riprendi la produzione normale quando un post risulta PUBLISHED. Soluzione lato utente: upgrade del piano Metricool o attendere il reset (1/1).
+
+**Aggiornamento 1/1/2027:** il blocco §7 è finito col reset mensile (ep41 PUBLISHED il 1/1). Produzione normale ripresa: 1 video/giorno alle 10:00 (default). Il piano Metricool sembra avere un tetto di ~20 post/mese: a ogni run controlla `getScheduledPosts` e, se ricompare 'account limit', torna al §7.
