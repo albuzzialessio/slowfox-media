@@ -1,0 +1,178 @@
+{
+ "id": 43,
+ "tag": "FONDO EMERGENZA",
+ "theme": "blue",
+ "sentences": [
+  "Se domani smetti di guadagnare, per quanti mesi resisti?",
+  "Questo margine si chiama fondo emergenza.",
+  "La regola base: almeno tre mesi di spese da parte.",
+  [
+   "Esempio ipotetico: spendi 1.200 € al mese.",
+   "Esempio ipotetico: spendi milleduecento euro al mese."
+  ],
+  [
+   "Tre mesi fanno 3.600 €.",
+   "Tre mesi fanno tremilaseicento euro."
+  ],
+  "Non serve averli subito: serve iniziare.",
+  [
+   "Con 100 € al mese ci arrivi in 36 mesi, cioè tre anni.",
+   "Con cento euro al mese ci arrivi in trentasei mesi, cioè tre anni."
+  ],
+  [
+   "Con 200 € al mese bastano 18 mesi.",
+   "Con duecento euro al mese bastano diciotto mesi."
+  ],
+  "Tienili su un conto separato, dove non li vedi ogni giorno.",
+  "Toccali solo per vere emergenze, non per i saldi.",
+  [
+   "Quanto metti via al mese: 100, 150 o 200 €? Scrivilo e salva il video.",
+   "Quanto metti via al mese: cento, centocinquanta o duecento euro? Scrivilo nei commenti e salva il video."
+  ]
+ ],
+ "caption": "Quanti mesi resisti senza stipendio?",
+ "post": "Fondo emergenza: 3 mesi di spese = 3.600 € se spendi 1.200 € al mese (esempio ipotetico). Quanto metti via: 100, 150 o 200 €? Scrivilo 👇 #fondoemergenza #risparmiare #soldi #finanzapersonale #mentalitàfinanziaria",
+ "scenes": [
+  [
+   "question",
+   {
+    "lines": [
+     "SE DOMANI SMETTI",
+     "DI GUADAGNARE?"
+    ]
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "shield",
+    "coins": false,
+    "lines": [
+     "FONDO",
+     "EMERGENZA"
+    ]
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 3,
+    "suf": " MESI",
+    "label": "DI SPESE DA PARTE",
+    "sub": "la regola base",
+    "icon": "calendar"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 1200,
+    "suf": " €",
+    "label": "SPESE AL MESE",
+    "sub": "esempio ipotetico",
+    "icon": "wallet"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 3600,
+    "suf": " €",
+    "label": "TRE MESI DI SPESE",
+    "sub": "1.200 € × 3",
+    "icon": "shield"
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "check",
+    "lines": [
+     "NON SERVE",
+     "AVERLI SUBITO"
+    ]
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 36,
+    "suf": " MESI",
+    "label": "CON 100 € AL MESE",
+    "sub": "cioè tre anni",
+    "icon": "clock"
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "clock",
+     "title": "100 € AL MESE",
+     "value": "36 MESI",
+     "sub": "tre anni",
+     "good": false
+    },
+    "r": {
+     "icon": "chartup",
+     "title": "200 € AL MESE",
+     "value": "18 MESI",
+     "sub": "un anno e mezzo",
+     "good": true
+    }
+   }
+  ],
+  [
+   "icons",
+   {
+    "items": [
+     [
+      "piggy",
+      "CONTO"
+     ],
+     [
+      "shield",
+      "SEPARATO"
+     ],
+     [
+      "check",
+      "AL SICURO"
+     ]
+    ],
+    "title": "TIENILI A PARTE",
+    "sub": "lontano dagli occhi"
+   }
+  ],
+  [
+   "list",
+   {
+    "title": "SOLO PER",
+    "items": [
+     [
+      "check",
+      "Spese mediche urgenti"
+     ],
+     [
+      "check",
+      "Perdita del lavoro"
+     ],
+     [
+      "cross",
+      "Saldi e sconti"
+     ]
+    ]
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "100, 150 o 200 €?",
+    "sub": "Scrivilo e salva il video"
+   }
+  ]
+ ]
+}
