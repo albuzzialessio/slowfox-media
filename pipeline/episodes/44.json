@@ -1,0 +1,209 @@
+{
+ "id": 44,
+ "tag": "SFIDA 100 € · 1/8",
+ "theme": "gold",
+ "sentences": [
+  [
+   "Ti faccio mettere via 100 € in due settimane, senza sentirli.",
+   "Ti faccio mettere via cento euro in due settimane, senza sentirli."
+  ],
+  "Le regole: otto passi, una sola azione per video, nessuna rinuncia assurda.",
+  "Passo uno: apri l'estratto conto degli ultimi trenta giorni.",
+  "Cerca le spese che non ricordi, o che non ti servivano.",
+  "Segnane tre, anche piccole.",
+  "Poi scegli quella che puoi tagliare senza rimpianti.",
+  [
+   "Oggi ti bastano 10 €.",
+   "Oggi ti bastano dieci euro."
+  ],
+  [
+   "Se torna ogni mese, sono 120 € all'anno.",
+   "Se torna ogni mese, sono centoventi euro all'anno."
+  ],
+  [
+   "Contatore della sfida: 10 € su 100.",
+   "Contatore della sfida: dieci euro su cento."
+  ],
+  "Domani, passo due: i soldi nascosti negli abbonamenti.",
+  "Segui il profilo, così non perdi nessun passo.",
+  "Fatto? Scrivi FATTO nei commenti."
+ ],
+ "caption": "Passo 1/8 · Sfida 100 €",
+ "post": "Passo 1/8 · Sfida 100 € · Apri l'estratto conto e trova 10 €. Scrivi FATTO 👇 #sfida100euro #risparmiare #soldi #estrattoconto #finanzapersonale",
+ "scenes": [
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 100,
+    "suf": " €",
+    "label": "SFIDA IN 14 GIORNI",
+    "sub": "PASSO 1/8 · TOTALE 0 €",
+    "icon": "piggy"
+   }
+  ],
+  [
+   "list",
+   {
+    "title": "LE REGOLE",
+    "items": [
+     [
+      "check",
+      "8 passi in 2 settimane"
+     ],
+     [
+      "check",
+      "1 azione a video"
+     ],
+     [
+      "check",
+      "Nessuna rinuncia assurda"
+     ]
+    ]
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "wallet",
+    "coins": false,
+    "lines": [
+     "PASSO 1/8",
+     "ESTRATTO CONTO"
+    ]
+   }
+  ],
+  [
+   "icons",
+   {
+    "items": [
+     [
+      "question",
+      "NON RICORDO"
+     ],
+     [
+      "cross",
+      "NON SERVIVA"
+     ],
+     [
+      "clock",
+      "ABITUDINE"
+     ]
+    ],
+    "title": "CERCA LE SPESE",
+    "sub": "ultimi 30 giorni"
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 3,
+    "suf": " SPESE",
+    "label": "DA SEGNARE",
+    "sub": "anche piccole",
+    "icon": "bookmark"
+   }
+  ],
+  [
+   "words",
+   {
+    "icon": "check",
+    "lines": [
+     "TAGLIA QUELLA",
+     "SENZA RIMPIANTI"
+    ]
+   }
+  ],
+  [
+   "bignum",
+   {
+    "from": 0,
+    "to": 10,
+    "suf": " €",
+    "label": "OBIETTIVO DI OGGI",
+    "sub": "passo 1/8",
+    "icon": "coin"
+   }
+  ],
+  [
+   "split",
+   {
+    "l": {
+     "icon": "calendar",
+     "title": "OGNI MESE",
+     "value": "10 €",
+     "sub": "spesa ricorrente",
+     "good": false
+    },
+    "r": {
+     "icon": "chartup",
+     "title": "IN UN ANNO",
+     "value": "120 €",
+     "sub": "10 € × 12",
+     "good": true
+    }
+   }
+  ],
+  [
+   "bars",
+   {
+    "items": [
+     [
+      "TROVATI",
+      10,
+      2
+     ],
+     [
+      "MANCANO",
+      90,
+      0
+     ]
+    ],
+    "suf": " €",
+    "title": "CONTATORE SFIDA 100 €",
+    "sub": "totale: 10 €",
+    "max": 100
+   }
+  ],
+  [
+   "hero",
+   {
+    "icon": "calendar",
+    "coins": true,
+    "lines": [
+     "DOMANI: PASSO 2/8",
+     "GLI ABBONAMENTI"
+    ]
+   }
+  ],
+  [
+   "icons",
+   {
+    "items": [
+     [
+      "user",
+      "SEGUI"
+     ],
+     [
+      "bookmark",
+      "SALVA"
+     ],
+     [
+      "star",
+      "PASSO 2/8"
+     ]
+    ],
+    "title": "NON PERDERTI NIENTE",
+    "sub": ""
+   }
+  ],
+  [
+   "cta",
+   {
+    "title": "SCRIVI FATTO",
+    "sub": "Passo 1/8 · totale 10 €"
+   }
+  ]
+ ]
+}
