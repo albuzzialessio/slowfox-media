@@ -109,7 +109,7 @@ L'utente ti ha dato la gestione completa del canale: obiettivo = più visualizza
    Primi 2 secondi = hook forte; una scena diversa per frase; sottotitoli sempre; chiudi con una domanda per i commenti. Rispondere ai commenti non è possibile via Metricool: se vedi commenti rilevanti, segnalalo nel riepilogo.
 6. **Riepilogo.** Chiudi con una riga per l'utente: episodio, orario, cosa hai imparato/cambiato (es. "ep3 programmato 18:10, hook a domanda, tema X perché Y"). Notifica push solo per problemi o per un risultato davvero notevole.
 
-## 6. Frequenza attuale (dal 3/12/2026): 1 video al giorno
+## 6. [SUPERATO dal §8 dal 2/1/2027] Frequenza 1 video al giorno
 Dal 28/11 al 2/12 si pubblicavano 2 video al giorno, ma da ep17 (29/11) ogni video è fermo a ~240 views (prima ~700 a video): il totale giornaliero è calato.
 Dal 3/12 si torna a 1 VIDEO AL GIORNO: ogni run (~17:30 Europe/Rome) produce SOLO l'episodio di domani alle 10:00 (se il run è fuori orario, programma comunque il prossimo 10:00 libero). Flusso: voce → render → inbox/video.mp4 (URL raw per SHA) → Metricool → `git rm inbox/video.mp4`.
 Verifica nei run successivi: se i video tornano ~700 views, la frequenza era la causa; se restano ~240, valuta pausa di 2-3 giorni o cambio drastico (voce/ritmo/copertina/tipo di contenuto), vedi learnings.md. Se ci sono pochi crediti Speko (ora ~8,9 USD, ~0,3-0,4 USD a episodio), avvisa con PushNotification.
@@ -118,3 +118,30 @@ Verifica nei run successivi: se i video tornano ~700 views, la frequenza era la 
 Se `getScheduledPosts` mostra un post TikTok con status ERROR e detailedStatus 'You have reached your Metricool account limit.', Metricool non pubblica piu' (dicembre: 20 post pubblicati, probabile limite mensile del piano). Non produrre nuovi episodi (spreco di crediti Speko): verifica solo se un retry (updateScheduledPost del post in errore a +7 min) riesce, aggiorna learnings/state e avvisa Alessio con PushNotification (una volta; ripeti solo se cambia qualcosa). Riprendi la produzione normale quando un post risulta PUBLISHED. Soluzione lato utente: upgrade del piano Metricool o attendere il reset (1/1).
 
 **Aggiornamento 1/1/2027:** il blocco §7 è finito col reset mensile (ep41 PUBLISHED il 1/1). Produzione normale ripresa: 1 video/giorno alle 10:00 (default). Il piano Metricool sembra avere un tetto di ~20 post/mese: a ogni run controlla `getScheduledPosts` e, se ricompare 'account limit', torna al §7.
+
+
+## 8. NUOVA STRATEGIA dal 2/1/2027: serie "SFIDA 100 €" + 4 video/settimana, più qualità (decisa con Alessio)
+**Perché:** 40 video in 7 settimane, tutti al plateau ~700 views, solo ~14 follower totali, commenti ~0. Formato uguale ogni giorno (voce+grafica+"numero shock"),
+nessun motivo per seguire il profilo. Orari/temi/lunghezze non spostano nulla. Unici segnali: sfide/serie (ep30 10 share, ep27 1.014 views/48 like). Vincoli: voce Giancarlo,
+nicchia soldi/mentalità, Alessio non compare in video, nessun budget extra (il piano Metricool regge ~20 post/mese: con 4/settimana siamo a ~17).
+
+**Frequenza:** 4 video a settimana, pubblicati **lun, mer, ven, dom alle 10:00 Europe/Rome**. L'attività gira **sab, dom, mar, gio alle 17:33 Europe/Rome** (il giorno prima) e produce SOLO il video del giorno dopo
+(sab→dom, dom→lun, mar→mer, gio→ven). Se il run cade fuori giorno, programma comunque il prossimo slot libero tra lun/mer/ven/dom 10:00.
+
+**Serie "SFIDA 100 €" (stagione 1, 8 passi, ≈2 settimane):** obiettivo "metti via 100 € in 2 settimane senza sentirli". Ogni video = un passo, numeri sempre ipotetici e verificabili.
+Passi (contatore cumulativo mostrato in una scena a inizio e fine video): 1) regole + estratto conto ultimi 30 giorni, trova 10 € (tot 10) · 2) abbonamenti dimenticati, disdici 1 = 10 € (20) ·
+3) bar/caffè: 5 giorni da casa = 15 € (35) · 4) delivery: un ordine in meno = 10 € (45) · 5) regola delle 24 ore sugli acquisti d'impulso = 10 € (55) · 6) pranzo: 3 volte da casa = 15 € (70) ·
+7) bolletta/telefono: confronta l'offerta = 10 € (80) · 8) vendi 1 cosa che non usi = 20 € (100) + bonifico automatico + annuncio stagione 2 (scegli con i dati).
+Date: passo 1 dom 3/1, 2 lun 4/1, 3 mer 6/1, 4 ven 8/1, 5 dom 10/1, 6 lun 11/1, 7 mer 13/1, 8 ven 15/1 (dettagli in state.json `series`). Ep43 (fondo emergenza, 2/1) resta fuori serie.
+
+**Regole di qualità (ogni passo):**
+- Hook nei primi 2 secondi con promessa o domanda concreta ("Passo 3 della sfida: oggi ti faccio trovare 15 € senza rinunciare a niente"); frase 1 mostra subito "PASSO N/8 · TOTALE X €".
+- 10-12 frasi, 35-45 s, una sola idea per video, un'azione da fare OGGI, un numero chiave grande in scena. Niente riempitivi: rileggi il testo e taglia ogni frase che non serve.
+- Open loop finale: chiudi annunciando il passo successivo ("Domani: i 10 € nascosti negli abbonamenti. Segui per non perderlo") + domanda semplice ("Scrivi FATTO se l'hai fatto").
+- Caption: "Passo N/8 · Sfida 100 € · <azione>" + hashtag fissi #sfida100euro #risparmiare #soldi + 2-3 specifici (max 6). Etichetta IA sempre attiva.
+- Controlla almeno 4 fotogrammi (inizio, metà, contatore, CTA): testi non tagliati, sottotitoli leggibili, contatore corretto. Ri-renderizza se qualcosa non va.
+- Tipi scena: niente due uguali di fila; usa `bignum`/`bars`/`list` per il contatore cumulativo.
+
+**Misura (ogni run, PRIMA di scrivere):** views/like/commenti/condivisioni dei passi già usciti + follower (metriche evolution TKEV07 followers, TKEV08 nuovi follower, TKEV09 visite al profilo) sugli ultimi 14 giorni.
+Decisione: dopo il passo 4 e dopo il passo 8 confronta con il plateau ~700 e con i follower (baseline 15 al 2/1). Se i follower non si muovono né le condivisioni salgono, passa a un altro formato
+(stagione 2 con taglio diverso: storytelling/confronti reali) invece di insistere. Scrivi le conclusioni in learnings.md. Segnala a Alessio con push solo se: follower +10 in una settimana, un video >3.000 views, o problemi (limite Metricool, crediti Speko).
